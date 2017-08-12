@@ -39,3 +39,5 @@ Click here to read more about destroying other factions.
 ***
 
 **Note: Remember that every value can be changed in the main config file**
+
+**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)**
