@@ -39,3 +39,4 @@ Main config file will be generated after server start. Ths file contains all con
             minlength=2
         }
     }
+**Next page: [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)**
