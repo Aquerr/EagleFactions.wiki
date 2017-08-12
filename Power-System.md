@@ -33,7 +33,7 @@ At this time there are only two reasons why it is important to collect power:
 1. You can claim territories by using power.
 2. You can destroy other factions.
 
-Click here to read more about claiming territories.  
+[Click here](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands) to read more about claiming territories.  
 Click here to read more about destroying other factions.
 
 ***
