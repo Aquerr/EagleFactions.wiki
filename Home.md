@@ -13,6 +13,6 @@ Take a look at our wiki below and find what you are looking for!
 * [First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
     * [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
     * [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
-* Power System
+* [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 * Custom in-faction ranks
 * PVP-Logger
