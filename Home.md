@@ -4,7 +4,7 @@
 
 As you were notified earlier, Eagle Factions is a factions/war plugin for Minecraft Sponge Server.
 
-However we offer you some new features that you may be interested in!
+However we offer some new features that you may be interested in!
 
 Take a look at our wiki below and find what you are looking for!
 
