@@ -16,5 +16,6 @@ Take a look at our wiki below and find what you are looking for!
 * [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
     * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
+* [Permissions](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * Custom in-faction ranks
 * PVP-Logger
