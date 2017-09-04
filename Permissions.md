@@ -40,5 +40,5 @@ Plugin is constantly updating so the list **may be changed in the future**.
 | **Admin** | Command | `eaglefactions.command.maxpower` | Gives access to maxpower command |
 | **Admin** | Build | `eaglefactions.safezone.build` | Allows building on the SafeZone |
 | **Admin** | Build | `eaglefactions.warzone.build` | Allows building on the WarZone |
-| **Admin/Player** | Interact | `eaglefactions.safezone.interact` | Allows using chests, levers etc. on the SafeZone |
-| **Admin/Player** | Interact | `eaglefactions.warzone.interact` | Allows using chests, levers etc. the WarZone |
+| **Admin** | Interact | `eaglefactions.safezone.interact` | Allows using chests, levers etc. on the SafeZone |
+| **Admin** | Interact | `eaglefactions.warzone.interact` | Allows using chests, levers etc. the WarZone |
