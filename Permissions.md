@@ -1,10 +1,10 @@
-# :closed_lock_with_key:  Permissions :closed_lock_with_key: 
+# 🔐 Permissions 🔐
 
-Here you can find the list of all permissions in **Eagle Factions**. :eagle: 
+Here you can find the list of all permissions in **Eagle Factions**. 🦅
 
 Plugin is constantly updating so the list **may be changed in the future**.
 
-## List of Permissions :scroll: 
+## List of Permissions 🔏
 
 | Level | Type | Permission | Description |
 |----| :------------- |:-------------| -----|
