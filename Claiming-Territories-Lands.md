@@ -41,6 +41,9 @@ To set it you will need to activate factions **admin mode** by using **/f admin*
 
 **WarZone** works as a place where players can fight but are not able to place or break blocks. You can set it in the same way like SafeZone but you need to join to WarZone **/f join WarZone**.
 
+**But how much land for SafeZone and WarZone can I claim?**
+You can claim 9999 chunks for SafeZone and WarZone. 😄 
+
 ***
 
 **Note: Remember that every value can be changed in the main config file**
