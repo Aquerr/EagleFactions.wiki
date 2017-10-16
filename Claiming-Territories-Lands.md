@@ -33,7 +33,7 @@ _**It is really not that hard to understand isn't it?!**_ 😄
 
 ### ☮️ SafeZone & WarZone ⚔️ 
 
-There are two predefined factions which already exists when you start your server.
+There are two predefined factions which already exists when you are starting your server.
 
 **SafeZone** works like a safe place for all players. Players and mobs can’t attack each other and no one is able to place or break blocks.
 
