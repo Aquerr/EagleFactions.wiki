@@ -31,7 +31,7 @@ If there are 4 players in a faction and each of them has power equal to 5 then t
 
 _**It is really not that hard to understand isn't it?!**_ 😄 
 
-### SafeZone & WarZone
+### ☮️ SafeZone & WarZone ⚔️ 
 
 There are two predefined factions which already exists when you start your server.
 
