@@ -10,13 +10,13 @@ Claiming gives you:
 - A land where only you and your faction can build in.
 - Other factions will not be able to brake your buildings in the claimed territory.
 - Chest protection. Other factions will not be able to open chests in your faction.
-- If noone from you faction will be in the game. The faction will stay locked from others. Noone will be able to enter your factions lands (it can be changed in the config file)
+- If noone from you faction will be in the game then the faction will become locked from others. Noone will be able to enter your factions lands (it can be changed in the config file)
 
 ### Claiming 🎏 
 
 The only persons who can claim lands are **faction's leader and officers**.
 
-To claim a land, stand in a chunk you want to claim and type in **/f claim**.
+To claim a land, stand in a chunk you want to claim and type **/f claim**.
 
 If you are tired of typing /f claim everytime you move to another chunk, You can use **/f autoclaim** which will automatically claim chunks for you while moving.
 
@@ -27,7 +27,7 @@ Well, in **Eagle Factions** the max amount of claims is based on faction's power
 
 **For example:**
 
-If there are 4 players in a faction and each of them has power equals to 5 then the faction will be able to claim **4*5=20** territories.
+If there are 4 players in a faction and each of them has power equal to 5 then the faction will be able to claim **4*5=20** territories.
 
 _**It is really not that hard to understand isn't it?!**_ 😄 
 
