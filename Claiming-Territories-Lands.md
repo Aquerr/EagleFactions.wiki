@@ -31,6 +31,16 @@ If there are 4 players in a faction and each of them has power equal to 5 then t
 
 _**It is really not that hard to understand isn't it?!**_ 😄 
 
+### SafeZone & WarZone
+
+There are two predefined factions which already exists when you start your server.
+
+**SafeZone** works like a safe place for all players. Players and mobs can’t attack each other and no one is able to place or break blocks.
+
+To set it you will need to activate factions **admin mode** by using **/f admin**, join SafeZone faction by using **/f join SafeZone** and claim these chunks which you want as a safe place.
+
+**WarZone** works as a place where players can fight but are not able to place or break blocks. You can set it in the same way like SafeZone but you need to join to WarZone **/f join WarZone**.
+
 ***
 
 **Note: Remember that every value can be changed in the main config file**
