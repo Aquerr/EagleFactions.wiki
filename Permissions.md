@@ -31,6 +31,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 | Player | Command | `eaglefactions.command.autoclaim` | Gives access to auto-claim command |
 | Player | Command | `eaglefactions.command.unclaim` | Gives access to unclaim command |
 | Player | Command | `eaglefactions.command.unclaimall` | Gives access to unclaimall command |
+| Player | Command | `eaglefactions.command.attack` | Gives access to attack command |
 | Player | Command | `eaglefactions.command.map` | Gives access to map command |
 | Player | Command | `eaglefactions.command.automap` | Gives access to automap command |
 | Player | Command | `eaglefactions.command.home` | Gives access to home command |
