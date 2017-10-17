@@ -49,4 +49,4 @@ You can claim 9999 chunks for SafeZone and WarZone. 😄
 
 **Note: Remember that every value can be changed in the main config file**
 
-**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)**
+**Next page: [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)**
