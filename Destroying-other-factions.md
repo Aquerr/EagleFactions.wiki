@@ -20,7 +20,7 @@ To destroy other factions’ lands, stand yourself in a claim you want to destro
 
 You will need to wait **10 seconds** in the same chink until the claim will be destroyed. If you move to the next chunk while waiting, then the command will be stopped.
 
-## If you will be attacked
+## If you will be attacked :sos: 
 
 If someone will attack your claim by typing **/f attack**, you will not be able to claim other chunks for **2 min**.
 Each usage of attack command will reset the wait time to 2 min.
