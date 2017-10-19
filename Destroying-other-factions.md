@@ -1,10 +1,10 @@
-## Destroying other factions
+## Destroying other factions :skull_and_crossbones: 
 
 Here you can find all informations about how to attack/destroy enemy factions.
 
 **NOTE: This feature is under testing and can be changed in the future.**
 
-## Destroying claims
+## Destroying claims :boom: 
 
 Before you will get to know how to unclaimed/attack someone’s claim you need to know how the current mechanics work.
 
@@ -28,3 +28,9 @@ Each usage of attack command will reset the wait time to 2 min.
 **Right now, nothing will happen if you lose all your claims**
 
 **But, it will be changed in the future**
+
+***
+
+**Note: Remember that every value can be changed in the main config file**
+
+**Next page: [Permissions](https://github.com/Aquerr/EagleFactions/wiki/Permissions)**
