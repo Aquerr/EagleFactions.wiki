@@ -13,6 +13,8 @@ Main config file will be generated after server start. Ths file contains all con
 		gameplay {
 			# Blocks entering faction's lands that players are offline.
 			blockEnteringFactions=true
+                        # Require claims to be connected? Default: true
+                        connectedClaims=true
 		}
 		name {
 			# This determines the maximum amount of characters a Factions's name can be.
