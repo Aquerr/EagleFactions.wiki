@@ -22,7 +22,7 @@ You will need to wait **10 seconds** in the same chink until the claim will be d
 
 ## If you will be attacked :dagger: 
 
-If someone will attack your claim by typing **/f attack**, you will not be able to claim other chunks for **2 min**.
+If someone will attack your claim by typing **/f attack**, your claiming command will be blocked for **2 min**.
 Each usage of attack command will reset the wait time to 2 min.
 
 **Right now, nothing will happen if you lose all your claims**
