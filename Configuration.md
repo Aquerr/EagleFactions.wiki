@@ -6,51 +6,60 @@ Main config file will be generated after server start. Ths file contains all con
 
 	# Contains all Eagle Factions related settings.
 	eaglefactions {
+		chat {
+			# Should faction name or tag display in chat when someone is writing? Default: tag (Available Options: tag, name)
+			prefix=tag
+		}
 		friendlyfire {
-			# Allows/denies friendly fire between alliances.
+			# Allows/denies friendly fire between alliances. Default: false
 			alliance=false
 		}
 		gameplay {
-			# Blocks entering faction's lands that players are offline.
+			# How much time in seconds takes destroying a claim. Default: 10
+			attacktime=10
+			# Blocks entering faction's lands that players are offline. Default: true
 			blockEnteringFactions=true
+			# Block entering to the SafeZone from the WarZone. Default: false
+			blockSafeZoneWhileInWarZone=false
 			# Require claims to be connected? Default: true
 			connectedClaims=true
 		}
 		name {
-			# This determines the maximum amount of characters a Factions's name can be.
+			# This determines the maximum amount of characters a Factions's name can be. Default: 30
 			maxlength=30
-			# This determines the minimum amount of characters a Factions's name can be.
+			# This determines the minimum amount of characters a Factions's name can be. Default: 3
 			minlength=3
 		}
+		playerlimit {
+			# Player limit in the faction. Default: 15
+			limit=15
+			# Turns on/off player limit in factions. Default: false
+			playerlimit=false
+		}
 		power {
-			# How much power will be removed on player death
+			# How much power will be removed on player death. Default: 2.0
 			decrement=2.0
-			# How much power will be restored for player after 1 minute of playing. (0.04 per minute = 1,2 per hour
+			# How much power will be restored for player after 1 minute of playing. (0.04 per minute = 1,2 per hour.) Default: 0.04
 			increment=0.04
-			# Player kill award
+			# Player kill award. Default: 2.0
 			killaward=2.0
-			# Maximum amount of power a player can have
+			# Maximum amount of power a player can have. Default: 10.0
 			maxpower=10.0
-			# Punishment after killing a teammate.
+			# Punishment after killing a teammate. Default: 1.0
 			punishment=1.0
-			# Starting amount of power
+			# Starting amount of power. Default: 5.0
 			startpower=5.0
 		}
-		prefix {
-			# Allows/denies displaying Faction prefixes.
-			display=true
-		}
 		spawn {
-			# Allows/denies mob spawning on factions lands.
+			# Allows/denies mob spawning on factions lands. Default: false
 			mobs=false
 		}
 		tag {
-			# This determines the minimum amount of characters a Factions's tag can be.
+			# This determines the minimum amount of characters a Factions's tag can be. Default: 5
 			maxlength=5
-			# This determines the minimum amount of characters a Factions's tag can be.
+			# This determines the minimum amount of characters a Factions's tag can be. Default: 2
 			minlength=2
 		}
 	}
-
 
 **Next page: [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)**
