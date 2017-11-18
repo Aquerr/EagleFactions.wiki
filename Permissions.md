@@ -37,6 +37,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 | Player | Command | `eaglefactions.command.home` | Gives access to home command |
 | Player | Command | `eaglefactions.command.sethome` | Gives access to sethome command |
 | Player | Command | `eaglefactions.command.coords` | Gives access to coords command |
+| **Admin** | Command | `eaglefactions.command.reload` | Gives access to reload command |
 | **Admin** | Command | `eaglefactions.command.admin` | Gives access to admin command |
 | **Admin** | Command | `eaglefactions.command.setpower` | Gives access to setpower command |
 | **Admin** | Command | `eaglefactions.command.maxpower` | Gives access to maxpower command |
