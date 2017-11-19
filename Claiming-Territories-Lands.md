@@ -10,13 +10,13 @@ Claiming gives you:
 - A land where only you and your faction can build in.
 - Other factions will not be able to brake your buildings in the claimed territory.
 - Chest protection. Other factions will not be able to open chests in your faction.
-- If noone from you faction will be in the game then the faction will become locked from others. Noone will be able to enter your factions lands (it can be changed in the config file)
+- If noone from your faction will be in the game then the faction will become locked from others. Noone will be able to enter your factions lands (it can be changed in the config file)
 
 ### Claiming 🎏 
 
-The only persons who can claim lands are **faction's leader and officers**.
+The only persons who can claim lands are **leaders and officers**.
 
-To claim a land, stand in a chunk you want to claim and type **/f claim**.
+To claim a land, stand yourself in a chunk you want to claim and type **/f claim** in the chat.
 
 If you are tired of typing /f claim everytime you move to another chunk, You can use **/f autoclaim** which will automatically claim chunks for you while moving.
 
@@ -37,7 +37,7 @@ There are two predefined factions which already exists when you are starting you
 
 **SafeZone** works like a safe place for all players. Players and mobs can’t attack each other and no one is able to place or break blocks.
 
-To set it you will need to activate factions **admin mode** by using **/f admin**, join SafeZone faction by using **/f join SafeZone** and claim these chunks which you want as a safe place.
+To set it you will need to activate factions **admin mode** by using **/f admin**, join SafeZone faction by using **/f join SafeZone** and claim chunks which you want as a safe place.
 
 **WarZone** works as a place where players can fight but are not able to place or break blocks. You can set it in the same way like SafeZone but you need to join to WarZone **/f join WarZone**.
 
