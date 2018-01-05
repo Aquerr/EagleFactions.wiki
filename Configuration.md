@@ -7,8 +7,10 @@ Main config file will be generated after server start. Ths file contains all con
 	# Contains all Eagle Factions related settings.
 	eaglefactions {
 		chat {
-			# Should faction name or tag display in chat when someone is writing? Default: tag (Available Options: tag, name)
-			prefix=tag
+			# Should faction name or tag be displayed in chat when someone is writing? Default: tag (Available Options: tag, name, none)
+			factionprefix=tag
+			# Should faction rank (leader, officer) be displayed in chat when someone is writing? Default: true
+			factionrank=true
 		}
 		friendlyfire {
 			# Allows/denies friendly fire between alliances. Default: false
@@ -23,6 +25,19 @@ Main config file will be generated after server start. Ths file contains all con
 			blockSafeZoneWhileInWarZone=false
 			# Require claims to be connected? Default: true
 			connectedClaims=true
+			# Faction creation node. You can choose if faction should be created by items or for free.
+			factioncreation {
+				# Allows/denies using items/blocks to create a faction. Default: false
+				createbyitems=false
+				# A list of items/blocks that will be taken from the player after creating a faction.
+				# There is a simple list of items below which you can edit by yourself. Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
+				# Write every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
+				items=[
+					"minecraft:wool:1|35",
+					"minecraft:planks|20",
+					"minecraft:iron_ingot|4"
+				]
+			}
 		}
 		name {
 			# This determines the maximum amount of characters a Factions's name can be. Default: 30
@@ -61,5 +76,6 @@ Main config file will be generated after server start. Ths file contains all con
 			minlength=2
 		}
 	}
+
 
 **Next page: [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)**
