@@ -17,7 +17,9 @@ Plugin is constantly updating so the list **may be changed in the future**.
 | Player | Command | `eaglefactions.command.invite` | Gives access to invite command |
 | Player | Command | `eaglefactions.command.join` | Gives access to join command |
 | Player | Command | `eaglefactions.command.version` | Gives access to version command |
-| Player | Command | `eaglefactions.command.info` | Gives access to info command |
+| Player | Command | `eaglefactions.command.info` | Gives access to info command (In may not work properly on 0.9.9) |
+| Player | Command | `eaglefactions.command.info.self` | Gives access to self info command |
+| Player | Commnad | `eaglefactions.command.info.others` | Gives access to others info command |
 | Player | Command | `eaglefactions.command.player` | Gives access to player command |
 | Player | Command | `eaglefactions.command.ally` | Gives access to all ally commands |
 | Player | Command | `eaglefactions.command.ally.add` | Gives access to add ally command |
