@@ -43,7 +43,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 | **Admin** | Command | `eaglefactions.command.admin` | Gives access to admin command |
 | **Admin** | Command | `eaglefactions.command.setpower` | Gives access to setpower command |
 | **Admin** | Command | `eaglefactions.command.maxpower` | Gives access to maxpower command |
-| **Admin** | Build | `eaglefactions.safezone.build` | Allows building on the SafeZone |
-| **Admin** | Build | `eaglefactions.warzone.build` | Allows building on the WarZone |
-| **Admin** | Interact | `eaglefactions.safezone.interact` | Allows using chests, levers etc. on the SafeZone _**NOTE: Needed for block placing**_ |
-| **Admin** | Interact | `eaglefactions.warzone.interact` | Allows using chests, levers etc. the WarZone _**NOTE: Needed for block placing**_ |
+| **Admin** | Build | `eaglefactions.safezone.build` | Allows building in the SafeZone |
+| **Admin** | Build | `eaglefactions.warzone.build` | Allows building in the WarZone |
+| **Admin** | Interact | `eaglefactions.safezone.interact` | Allows using chests, levers etc. in the SafeZone _**NOTE: Needed for block placing**_ |
+| **Admin** | Interact | `eaglefactions.warzone.interact` | Allows using chests, levers etc. in the WarZone _**NOTE: Needed for block placing**_ |
