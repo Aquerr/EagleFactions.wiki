@@ -5,7 +5,7 @@ Here you can find the list of all permissions in **Eagle Factions**. 🦅
 Plugin is constantly updating so the list **may be changed in the future**.
 
 ## List of Permissions 🔏
-Actual for version 0.9.10:
+Actual for version **0.9.10**:
 
 | Level | Type | Permission | Description |
 |----| :------------- |:-------------| -----|
