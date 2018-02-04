@@ -11,7 +11,7 @@ Actual for version **0.9.10**:
 |----| :------------- |:-------------| -----|
 | Player | Commands | `eaglefactions` | Gives access to **everything** |
 | Player | Command | `eaglefactions.player` | Gives access to **player** commands |
-| Admin | Command | `eaglefactions.admin` | Gives access to **admin** commands |
+| **Admin** | Command | `eaglefactions.admin` | Gives access to **admin** commands |
 | Player | Command | `eaglefactions.player.help` | Gives access to help command |
 | Player | Command | `eaglefactions.player.create` | Gives access to create command |
 | Player | Command | `eaglefactions.player.disband` | Gives access to disband command |
