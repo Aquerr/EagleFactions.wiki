@@ -1,4 +1,4 @@
-[First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
+## [First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
 
 - [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 - [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
