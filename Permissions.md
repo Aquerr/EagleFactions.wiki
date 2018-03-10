@@ -13,12 +13,14 @@ Actual for version **0.9.10**:
 | Player | Command | `eaglefactions.player` | Gives access to **player** commands |
 | **Admin** | Command | `eaglefactions.admin` | Gives access to **admin** commands |
 | Player | Command | `eaglefactions.player.help` | Gives access to help command |
+| Player | Command | `eaglefactions.player.chat` | Gives access to chat command |
 | Player | Command | `eaglefactions.player.create` | Gives access to create command |
 | Player | Command | `eaglefactions.player.disband` | Gives access to disband command |
 | Player | Command | `eaglefactions.player.list` | Gives access to list command |
 | Player | Command | `eaglefactions.player.leave` | Gives access to leave command |
 | Player | Command | `eaglefactions.player.invite` | Gives access to invite command |
 | Player | Command | `eaglefactions.player.join` | Gives access to join command |
+| Player | Command | `eaglefactions.player.kick` | Gives access to kick command |
 | Player | Command | `eaglefactions.player.version` | Gives access to version command |
 | Player | Command | `eaglefactions.player.info` | Gives access to info command **(In may not work properly on 0.9.9**) |
 | Player | Command | `eaglefactions.player.info.self` | Gives access to self info command |
