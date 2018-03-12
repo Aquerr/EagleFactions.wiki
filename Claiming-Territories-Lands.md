@@ -20,7 +20,7 @@ To claim a land, stand yourself in a chunk you want to claim and type **/f claim
 
 If you are tired of typing /f claim everytime you move to another chunk, You can use **/f autoclaim** which will automatically claim chunks for you while moving.
 
-### Claim Limitation 🛑 
+### Claim Limit 🛑 
 
 There must be something that can limit the amount of claims a faction can do.
 Well, in **Eagle Factions** the max amount of claims is based on faction's power.
