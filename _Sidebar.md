@@ -11,3 +11,5 @@
 💀 [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 
 🔏 [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
+
+🚫 [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
