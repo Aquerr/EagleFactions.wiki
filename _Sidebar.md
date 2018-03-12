@@ -1,11 +1,13 @@
-## [First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
+👶 [First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
 
-- [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
-- [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
+💾 [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 
-[Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
+📄 [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
 
-- [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
-- [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
+⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
-[Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
+⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
+
+💀 [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
+
+🔏 [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
