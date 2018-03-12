@@ -13,3 +13,7 @@
 🔏 [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 
 🚫 [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
+
+## Engine 2
+
+🏴 [New Gamestyle](https://github.com/Aquerr/EagleFactions/wiki/Engine-2-Gamestyle)
