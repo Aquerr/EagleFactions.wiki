@@ -12,8 +12,6 @@ You can destroy other factions’ lands only if:
 - Their power is lower than 20% of their max power.
 - Your faction’s power is higher than their power.
 
-**NOTE: It will be possible to adjust these options in the future updates.**
-
 **Ok, but how do I do it?**
 
 To destroy other factions’ lands, stand yourself in a claim you want to destroy and type **/f attack**.
