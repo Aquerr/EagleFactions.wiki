@@ -33,4 +33,4 @@ Each usage of attack command will reset the wait time to 2 min.
 
 **Note: Remember that every value can be changed in the main config file**
 
-**Next page: [Permissions](https://github.com/Aquerr/EagleFactions/wiki/Permissions)**
+**Next page: [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)**
