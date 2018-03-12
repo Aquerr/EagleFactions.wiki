@@ -18,4 +18,4 @@ Take a look at our wiki below and find what you are looking for!
     * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 * [Permissions](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * Custom in-faction ranks
-* PVP-Logger
+* [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
