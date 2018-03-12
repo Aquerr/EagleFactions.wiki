@@ -3,111 +3,181 @@
 Main config file will be generated after server start. Ths file contains all configs which are used by **Eagle Factions**. You can change this as you need.
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
+```
+#######################################################
+##                                                   ##
+##            EAGLE FACTIONS MAIN CONFIG             ##
+##                                                   ##
+#######################################################
+#######################################################
+#                                                     #
+#                     Gamestyle                       #
+#                                                     #
+#######################################################
 
-	# Contains all Eagle Factions related settings.
-	eaglefactions {
-		chat {
-			# Should faction name or tag be displayed in chat when someone is writing? Default: tag (Available Options: tag, name, none)
-			factionprefix=tag
-			# Should faction rank (leader, officer) be displayed in chat when someone is writing? Default: true
-			factionrank=true
-		}
-		claims {
-			# Here you can find all options for claiming by using items.
-			"Claiming_By_Items" {
-				# A list of items/blocks that will be taken from the player after creating a faction.
-				# There is a simple list of items below which you can edit by yourself. Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
-				# Write every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
-				Items=[
-					"minecraft:wool:1|35",
-					"minecraft:planks|20",
-					"minecraft:iron_ingot|4"
-				]
-				# Allows/denies using items/blocks to claim a territory. Default: false
-				"Turned_On"=false
-			}
-			# How much time in seconds should claiming take? (Delayed_Claim must be set to true for this to work) Default: 10
-			"Claiming_Time"=10
-			# Should it take some time to claim a territory? Default: false
-			"Delayed_Claim"=false
-		}
-		friendlyfire {
-			# Allows/denies friendly fire between alliances. Default: false
-			alliance=false
-		}
-		gameplay {
-			# Should attacking other factions (using /f attack command) be able only at night? Default: false
-			attackOnlyAtNight=false
-			# How much time in seconds takes destroying a claim. Default: 10
-			attacktime=10
-			# Blocks entering faction's lands that players are offline. Default: true
-			blockEnteringFactions=true
-			# Block entering to the SafeZone from the WarZone. Default: false
-			blockSafeZoneWhileInWarZone=false
-			# Require claims to be connected? Default: true
-			connectedClaims=true
-			# Faction creation node. You can choose if faction should be created by items or for free.
-			factioncreation {
-				# Allows/denies using items/blocks to create a faction. Default: false
-				createbyitems=true
-				# A list of items/blocks that will be taken from the player after creating a faction.
-				# There is a simple list of items below which you can edit by yourself. Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
-				# Write every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
-				items=[
-					"minecraft:wool:1|35",
-					"minecraft:planks|20",
-					"minecraft:iron_ingot|4"
-				]
-			}
-		}
-		home {
-			"Block_Home_After_Death_In_Own_Faction" {
-				# How much time in seconds should player be blocked before using Home Command? Default: 60
-				Time=60
-				# Block using of /home command after being killed in own faction territory? Default: false
-				"Turned_On"=false
-			}
-			# Should players be able to teleport to faction's home while being in other world? Default: false
-			teleportBetweenWorlds=false
-		}
-		name {
-			# This determines the maximum amount of characters a Factions's name can be. Default: 30
-			maxlength=30
-			# This determines the minimum amount of characters a Factions's name can be. Default: 3
-			minlength=3
-		}
-		playerlimit {
-			# Player limit in the faction. Default: 15
-			limit=15
-			# Turns on/off player limit in factions. Default: false
-			playerlimit=false
-		}
-		power {
-			# How much power will be removed on player death. Default: 2.0
-			decrement=2.0
-			# How much power will be restored for player after 1 minute of playing. (0.04 per minute = 1,2 per hour.) Default: 0.04
-			increment=0.04
-			# Player kill award. Default: 2.0
-			killaward=2.0
-			# Maximum amount of power a player can have. Default: 10.0
-			maxpower=10.0
-			# Punishment after killing a teammate. Default: 1.0
-			punishment=1.0
-			# Starting amount of power. Default: 5.0
-			startpower=5.0
-		}
-		spawn {
-			# Allows/denies mob spawning on factions lands. Default: false
-			mobs=false
-			# Should player spawn at faction's home after death? Default: false
-			spawnAtHomeAfterDeath=false
-		}
-		tag {
-			# This determines the minimum amount of characters a Factions's tag can be. Default: 5
-			maxlength=5
-			# This determines the minimum amount of characters a Factions's tag can be. Default: 2
-			minlength=2
-		}
-	}
+# Turn on friendlyfire in factions? Default: false
+friendlyfire-faction:false
+
+# Turn on friendlyfire between alliances? Default: false
+friendlyfire-alliance=false
+
+# Should Attack Command be available only at night? Default: false
+attack-only-at-night=false
+
+# How many percentage of its max power a faction needs to have so the others will be able to attack it with /f attack command. Default: 20 (percentage)
+attack-min-power-percentage=20
+
+# How much time should it take to destroy enemy claim (in seconds)? Default: 10
+attack-time=10
+
+# Block entering to faction's land if players of that faction are offline. Default: true
+block-entering-faction-while-offline=true
+
+# Block entering to the SafeZone from the WarZone. Default: false
+block-safezone-from-warzone=false
+
+# Here you can turn on/off PVP-Logger & change the time (seconds)
+# when player will be able to disconnect after being attacked.
+pvp-logger {
+    active=true
+
+    time=60
+}
+
+#######################################################
+#                                                     #
+#                   Faction Options                   #
+#                                                     #
+#######################################################
+
+name {
+    # This determines the maximum amount of characters a Factions's name can be. Default: 30
+    max-length=30
+    # This determines the minimum amount of characters a Factions's name can be. Default: 3
+    min-length=3
+}
+
+tag {
+    # This determines the minimum amount of characters a Factions's tag can be. Default: 5
+    max-length=5
+    # This determines the minimum amount of characters a Factions's tag can be. Default: 2
+    min-length=2
+}
+
+# Here you can toggle creating factions by items. Simply change "toggled" value to true.
+# You can set up which items should be taken from the player in the list below.
+creating-by-items{
+    toggled=false
+
+    # Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
+    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
+    items=[
+        "minecraft:wool:1|35",
+        "minecraft:planks|20",
+        "minecraft:iron_ingot|4"
+    ]
+}
+
+player-limit {
+    # Turns on/off player limit in factions. Default: false
+    toggled=false
+    # Player limit in the faction. Default: 15
+    limit=15
+}
+
+#######################################################
+#                                                     #
+#                Claims & Territories                 #
+#                                                     #
+#######################################################
+
+# Do claims need to be connected to each other? Default: true
+connected-claims=true
+
+# Should blocks in claims be protected before explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
+disable-block-destroy=false
+
+# Here you can toggle claiming territories by items. Simply change "toggled" value to true.
+# You can set up which items should be taken from the player in the list below.
+claiming-by-items {
+    toggled=false
+
+    # Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
+    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
+    items=[
+        "minecraft:wool:1|35",
+        "minecraft:planks|20",
+        "minecraft:iron_ingot|4"
+    ]
+}
+
+# Here you can edit the time (in seconds) before a territory will be claimed.
+delayed-claim {
+    toggled=false
+    claiming-time=10
+}
+
+#######################################################
+#                                                     #
+#                       Chat                          #
+#                                                     #
+#######################################################
+
+# What prefix should be displayed in chat when someone will send a message. Default: tag
+# Available Options: "tag", "name", "none"
+faction-prefix=tag
+
+# Should player rank from faction (like "leader" or "office") be displayed in chat? Default: true
+faction-rank=true
+
+#######################################################
+#                                                     #
+#                       Power                         #
+#                                                     #
+#######################################################
+
+power {
+    # How much power will be removed on player death. Default: 2.0
+    decrement=2.0
+    # How much power will be restored for player after 1 minute of playing. (0.04 per minute = 1,2 per hour.) Default: 0.04
+    increment=0.04
+    # Player kill award. Default: 2.0
+    kill-award=2.0
+    # Punishment after killing a teammate. Default: 1.0
+    punishment=1.0
+    # Starting amount of power. Default: 5.0
+    start-power=5.0
+    # Maximum amount of power a player can have. Default: 10.0
+    max-power=10.0
+}
+
+#######################################################
+#                                                     #
+#                  Spawning & Home                    #
+#                                                     #
+#######################################################
+
+spawn {
+    # Allows/denies mob spawning on factions lands. Default: false
+    mobs=false
+    # Should player spawn at faction's home after death? Default: false
+    spawn-at-home-after-death=false
+}
+
+# Time (seconds) you need to stay still after using /f home
+home-delay=5
+
+# Time (seconds) you need to wait to use home command again.
+home-cooldown=60
+
+# Should it be possible to teleport to home from other worlds?
+home-from-other-worlds=false
+
+# Extra feature which after toggling on blocks teleporting to faction's home if a player just died in own faction's territory.
+block-home-after-death-in-own-faction {
+    toggled=false
+    time=60
+}
+```
 
 **Next page: [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)**
