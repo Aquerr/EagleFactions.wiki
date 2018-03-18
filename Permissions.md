@@ -45,6 +45,7 @@ Actual for version **0.9.12**:
 | Player | Command | `eaglefactions.player.home` | Gives access to home command |
 | Player | Command | `eaglefactions.player.sethome` | Gives access to sethome command |
 | Player | Command | `eaglefactions.player.coords` | Gives access to coords command |
+| **Admin** | Notify | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one |
 | **Admin** | Command | `eaglefactions.admin.reload` | Gives access to reload command |
 | **Admin** | Command | `eaglefactions.admin.adminmode` | Gives access to admin command |
 | **Admin** | Command | `eaglefactions.admin.setpower` | Gives access to setpower command |
