@@ -32,6 +32,7 @@ Actual for version **0.9.12**:
 | Player | Command | `eaglefactions.player.enemy` | Gives access to all enemy commands |
 | Player | Command | `eaglefactions.player.enemy.add` | Gives access to add enemy command |
 | Player | Command | `eaglefactions.player.enemy.remove` | Gives access to remove enemy command |
+| Player | Command | `eaglefactions.player.setleader` | Gives access to set leader command |
 | Player | Command | `eaglefactions.player.officer` | Gives access to officer command |
 | Player | Command | `eaglefactions.player.friendlyfire` | Gives access to friendlyfire command |
 | Player | Command | `eaglefactions.player.claim` | Gives access to claim command |
