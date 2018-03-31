@@ -8,7 +8,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Actual for version **0.9.12**:
 
 | Level | Type | Usage | Permission | Description |
-|----| :------------- |----|-------------| -----|
+|----| :------------- |----|-------------| -------------|
 | Player | Commands | Everything | `eaglefactions` | Gives access to **everything** |
 | Player | Command | Player Commands | `eaglefactions.player` | Gives access to **player** commands |
 | **Admin** | Command | Admin Commands | `eaglefactions.admin` | Gives access to **admin** commands |
