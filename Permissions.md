@@ -22,34 +22,34 @@ Actual for version **0.9.12**:
 | Player | Command | `/f join <factionname>` | `eaglefactions.player.join` | Gives access to join command |
 | Player | Command | `/f kick <player>` | `eaglefactions.player.kick` | Gives access to kick command |
 | Player | Command | `/f version` | `eaglefactions.player.version` | Gives access to version command |
-| Player | Command | `/f info [factionname]` | `eaglefactions.player.info` | Gives access to info command **(In may not work properly on 0.9.9**) |
+| Player | Command | `/f info [factionname]` | `eaglefactions.player.info` | Gives access to info commands |
 | Player | Command | `/f info [factionname]` | `eaglefactions.player.info.self` | Gives access to self info command |
 | Player | Commnad | `/f info [factionname]` | `eaglefactions.player.info.others` | Gives access to others info command |
-| Player | Command | `/f player [player]` | `eaglefactions.player.player` | Gives access to player command |
+| Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player |
 | Player | Command | `/f ally <add/remove> <factionname>` | `eaglefactions.player.ally` | Gives access to all ally commands |
 | Player | Command | `/f ally add <factionname>` | `eaglefactions.player.ally.add` | Gives access to add ally command |
 | Player | Command | `/f ally remove <factionname>` | `eaglefactions.player.ally.remove` | Gives access to remove ally command |
 | Player | Command | `/f enemy <add/remove> <factionname>` | `eaglefactions.player.enemy` | Gives access to all enemy commands |
 | Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | Gives access to add enemy command |
 | Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | Gives access to remove enemy command |
-| Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Gives access to set leader command |
-| Player | Command | `/f office <player>` | `eaglefactions.player.officer` | Gives access to officer command |
+| Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction |
+| Player | Command | `/f office <player>` | `eaglefactions.player.officer` | Set a player as a officer |
 | Player | Command | `/f friendlyfire` | `eaglefactions.player.friendlyfire` | **REMOVED IN 0.9.10** |
-| Player | Command | `/f claim` | `eaglefactions.player.claim` | Gives access to claim command |
-| Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Gives access to auto-claim command |
-| Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Gives access to unclaim command |
-| Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Gives access to unclaimall command |
-| Player | Command | `/f attack` | `eaglefactions.player.attack` | Gives access to attack command |
-| Player | Command | `/f map` | `eaglefactions.player.map` | Gives access to map command |
-| Player | Command | `/f automap` | `eaglefactions.player.automap` | Gives access to automap command |
-| Player | Command | `/f home` | `eaglefactions.player.home` | Gives access to home command |
-| Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Gives access to sethome command |
-| Player | Command | `/f coords` | `eaglefactions.player.coords` | Gives access to coords command |
+| Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing |
+| Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming |
+| Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing |
+| Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Unclaims all lands |
+| Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim you are currently standing in |
+| Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map |
+| Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk |
+| Player | Command | `/f home` | `eaglefactions.player.home` | Teleports to faction's home |
+| Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home |
+| Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home |
 | **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one |
-| **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Gives access to reload command |
-| **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Gives access to admin command |
-| **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Gives access to setpower command |
-| **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Gives access to maxpower command |
+| **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server) |
+| **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode. |
+| **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power |
+| **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower |
 | **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone |
 | **Admin** | Build | Not a command | `eaglefactions.warzone.build` | Allows building in the WarZone |
 | **Admin** | Interact | Not a command | `eaglefactions.safezone.interact` | Allows using chests, levers etc. in the SafeZone _**NOTE: Needed for block placing**_ |
