@@ -9,7 +9,7 @@ Also, take a look at `/f flags` command. By using it, You can setup what your te
 ## List of Permissions 🔏
 Actual for version **0.9.12**:
 
-| Level | Type | Usage | Permission | Detailed Description |
+| Level | Type | Usage | Permission | Description |
 |----|:-------------|----|-------|-------------|
 | Player | Commands | Everything | `eaglefactions` | Gives access to **everything** |
 | Player | Command | Player Commands | `eaglefactions.player` | Gives access to **player** commands |
