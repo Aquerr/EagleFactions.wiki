@@ -45,6 +45,7 @@ Actual for version **0.9.12**:
 | Player | Command | `/f home` | `eaglefactions.player.home` | Teleports to faction's home |
 | Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home |
 | Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home |
+| Player | Command | `/f flags` | `eaglefactions.player.flags | Shows faction's flags. Can be used only by faction's leader. |
 | **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one |
 | **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server) |
 | **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode. |
