@@ -12,8 +12,18 @@ Player who disconnects during a fight will be punished and killed. 💀
 # when player will be able to disconnect after being attacked.
 pvp-logger {
     active=true
-
     time=60
+
+    # Here you can block commands during the fight
+    # You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will 
+    give the same result
+    # "*" = blocks all commands
+    blocked-commands-during-fight=[
+        "/f home",
+        "spawn",
+        "tpa",
+        "/tp"
+    ]
 }
 ```
 
