@@ -9,14 +9,19 @@ Main config file will be generated after server start. Ths file contains all con
 ##            EAGLE FACTIONS MAIN CONFIG             ##
 ##                                                   ##
 #######################################################
+
+# Here you can choose a language file that should be used for text message that comes from the plugin.
+language-file=english.conf
+
 #######################################################
 #                                                     #
 #                     Gamestyle                       #
 #                                                     #
 #######################################################
 
+
 # Turn on friendlyfire in factions? Default: false
-friendlyfire-faction:false
+friendlyfire-faction=false
 
 # Turn on friendlyfire between alliances? Default: false
 friendlyfire-alliance=false
@@ -40,8 +45,17 @@ block-safezone-from-warzone=false
 # when player will be able to disconnect after being attacked.
 pvp-logger {
     active=true
-
     time=60
+
+    # Here you can block commands during the fight
+    # You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will give the same result
+    # "*" = blocks all commands
+    blocked-commands-during-fight=[
+        "/f home",
+        "spawn",
+        "tpa",
+        "/tp"
+    ]
 }
 
 #######################################################
@@ -58,7 +72,7 @@ name {
 }
 
 tag {
-    # This determines the minimum amount of characters a Factions's tag can be. Default: 5
+    # This determines the maximum amount of characters a Factions's tag can be. Default: 5
     max-length=5
     # This determines the minimum amount of characters a Factions's tag can be. Default: 2
     min-length=2
@@ -94,8 +108,11 @@ player-limit {
 # Do claims need to be connected to each other? Default: true
 connected-claims=true
 
-# Should blocks in claims be protected before explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
-disable-block-destroy=false
+# Should blocks be protected in claims before explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
+disable-block-destroy-claims=false
+
+# Should blocks be protected in WarZone before explosions and mob-grief?
+disable-block-destroy-warzone=false
 
 # Here you can toggle claiming territories by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
@@ -117,6 +134,26 @@ delayed-claim {
     claiming-time=10
 }
 
+# The following node allows you to set which world is claimable, safezone, warzone or not claimable at all.
+# NOTE: New worlds detected by the plugin will be set as claimable worlds.
+worlds {
+    CLAIMABLE=[
+        "world"
+    ]
+
+    NOT_CLAIMABLE=[
+        "city_world"
+    ]
+
+    SAFE_ZONE=[
+        "safezone_world"
+    ]
+
+    WAR_ZONE=[
+        "warzone_world"
+    ]
+}
+
 #######################################################
 #                                                     #
 #                       Chat                          #
@@ -129,6 +166,18 @@ faction-prefix=tag
 
 # Should player rank from faction (like "leader" or "office") be displayed in chat? Default: true
 faction-rank=true
+
+# Should faction's prefix show fist in the message or faction's rank? Default: true
+# Change it to false if you want faction's rank to be displayed first.
+faction-prefix-first-in-chat=true
+
+# Allow coloring factions tags? Default: true
+colored-tags-allowed=true
+
+# Here you can edit characters that shows on the chat before and after factions prefix. For example: [TAG]
+# You can even color these character by using ampersand color codes. For example: "&4[" will give you a red square bracket [
+faction-prefix-start="["
+faction-prefix-end="]"
 
 #######################################################
 #                                                     #
@@ -143,8 +192,8 @@ power {
     increment=0.04
     # Player kill award. Default: 2.0
     kill-award=2.0
-    # Punishment after killing a teammate. Default: 1.0
-    punishment=1.0
+    # Penalty after killing a teammate. Default: 1.0
+    penalty=1.0
     # Starting amount of power. Default: 5.0
     start-power=5.0
     # Maximum amount of power a player can have. Default: 10.0
