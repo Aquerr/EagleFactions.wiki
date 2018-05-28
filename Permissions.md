@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.9.13**:
+Actual for version **0.9.15**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -35,7 +35,8 @@ Player | Command | `/f enemy <add/remove> <factionname>` | `eaglefactions.player
 Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | Gives access to add enemy command
 Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | Gives access to remove enemy command
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
-Player | Command | `/f office <player>` | `eaglefactions.player.officer` | Set a player as a officer
+Player | Command | `/f officer <player>` | `eaglefactions.player.officer` | Set a player as a officer
+Player | Command | `/f member <player>` | `eaglefactions.player.member` | Set a player as a member
 Player | Command | `/f friendlyfire` | `eaglefactions.player.friendlyfire` | **REMOVED IN 0.9.10**
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
@@ -48,6 +49,7 @@ Player | Command | `/f home` | `eaglefactions.player.home` | Teleports to factio
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home
 Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's flags. Can be used only by faction's leader.
+Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
