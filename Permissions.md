@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.9.15**:
+Actual for version **0.10.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -28,16 +28,15 @@ Player | Command | `/f info [factionname]` | `eaglefactions.player.info` | Gives
 Player | Command | `/f info [factionname]` | `eaglefactions.player.info.self` | Gives access to self info command
 Player | Commnad | `/f info [factionname]` | `eaglefactions.player.info.others` | Gives access to others info command
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
-Player | Command | `/f ally <add/remove> <factionname>` | `eaglefactions.player.ally` | Gives access to all ally commands
-Player | Command | `/f ally add <factionname>` | `eaglefactions.player.ally.add` | Gives access to add ally command
-Player | Command | `/f ally remove <factionname>` | `eaglefactions.player.ally.remove` | Gives access to remove ally command
-Player | Command | `/f enemy <add/remove> <factionname>` | `eaglefactions.player.enemy` | Gives access to all enemy commands
-Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | Gives access to add enemy command
-Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | Gives access to remove enemy command
+Player | Command | `/f ally <factionname>` | `eaglefactions.player.ally` | Gives access to ally command
+Player | Command | `/f ally add <factionname>` | `eaglefactions.player.ally.add` | **REMOVED IN 0.10.0**
+Player | Command | `/f ally remove <factionname>` | `eaglefactions.player.ally.remove` | **REMOVED IN 0.10.0**
+Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Gives access to enemy command
+Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | **REMOVED IN 0.10.0**
+Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | **REMOVED IN 0.10.0**
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
 Player | Command | `/f officer <player>` | `eaglefactions.player.officer` | Set a player as a officer
 Player | Command | `/f member <player>` | `eaglefactions.player.member` | Set a player as a member
-Player | Command | `/f friendlyfire` | `eaglefactions.player.friendlyfire` | **REMOVED IN 0.9.10**
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
