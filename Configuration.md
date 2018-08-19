@@ -3,6 +3,8 @@
 Main config file will be generated after server start. Ths file contains all configs which are used by **Eagle Factions**. You can change this as you need.
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
+
+Config file **actual for 0.10.0**
 ```
 #######################################################
 ##                                                   ##
@@ -57,6 +59,12 @@ pvp-logger {
         "/tp"
     ]
 }
+
+# Factions that have been inactive for this amount of time will be removed
+# Sufix determites a type of time: d = days, h = hours, m = minutes, s = seconds (Default: 0)
+# "10d" = factions will be deleted after 10 days
+# "0" = factions will not be deleted
+max-inactive-time="0"
 
 #######################################################
 #                                                     #
@@ -153,6 +161,12 @@ worlds {
         "warzone_world"
     ]
 }
+
+# Here you can specify which items will NOT be affected by protection system
+# Basically, it is a list of items that a player can use in protected (others) territory
+allowed-items=[
+    "minecraft:sword"
+]
 
 #######################################################
 #                                                     #
