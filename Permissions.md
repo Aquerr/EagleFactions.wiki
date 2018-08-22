@@ -35,8 +35,8 @@ Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Giv
 Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | **REMOVED IN 0.10.0**
 Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | **REMOVED IN 0.10.0**
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
-Player | Command | `/f officer <player>` | `eaglefactions.player.officer` | Set a player as a officer
-Player | Command | `/f member <player>` | `eaglefactions.player.member` | Set a player as a member
+Player | Command | `/f officer <player>` | `eaglefactions.player.officer` | **REMOVED IN 0.10.0**
+Player | Command | `/f member <player>` | `eaglefactions.player.member` | **REMOVED IN 0.10.0**
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
