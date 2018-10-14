@@ -9,7 +9,7 @@ Here you can find all informations about how to attack/destroy enemy factions.
 Before you will get to know how to unclaimed/attack someone’s claim you need to know how the current mechanics work.
 
 You can attack other factions’ lands only if:
-- You are a leader or officer
+- You are a leader or an officer
 - Their power is lower than 20% of their max power.
 - Your faction’s power is higher than their power.
 
