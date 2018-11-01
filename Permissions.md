@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.10.0**:
+Actual for version **0.10.1**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -48,12 +48,15 @@ Player | Command | `/f home` | `eaglefactions.player.home` | Teleports to factio
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home
 Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's flags. Can be used only by faction's leader.
+Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
+Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
 **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
+**Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
 **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone
 **Admin** | Build | Not a command | `eaglefactions.warzone.build` | Allows building in the WarZone
 **Admin** | Interact | Not a command | `eaglefactions.safezone.interact` | Allows using chests, levers etc. in the SafeZone _**NOTE: Needed for block placing**_
