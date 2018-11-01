@@ -15,9 +15,11 @@ pvp-logger {
     active=true
     time=60
 
+    # Should timer be shown in the scoreboard (sidebar)? Default: true
+    show-in-scoreboard=true
+
     # Here you can block commands during the fight
-    # You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will 
-    give the same result
+    # You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will give the same result
     # "*" = blocks all commands
     blocked-commands-during-fight=[
         "/f home",
@@ -31,3 +33,5 @@ pvp-logger {
 `active` = turn on/off PVP-Logger
 
 `time` = time (in seconds) which after a player will be able to disconnect without being punished.
+
+`show-in-scoreboard` = turn on/off showing timer in the scoreboard (sidebar)
