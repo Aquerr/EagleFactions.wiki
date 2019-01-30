@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.10.0**
+Config file **actual for 0.11.0**
 ```
 #######################################################
 ##                                                   ##
@@ -15,12 +15,31 @@ Config file **actual for 0.10.0**
 # Here you can choose a language file that should be used for text message that comes from the plugin.
 language-file=english.conf
 
+storage {
+    # Which storage type should be used?
+    # Available storage types: "hocon", "h2", "mysql"
+    type="hocon"
+
+    # If you are using a SQL database then you can setup a username and password for your connection here.
+    username="sa"
+    password="admin"
+
+    # Database url. If you are using MySQL then this field will be used to determine the url of the database. E.g. localhost:3306/ + database-file-name
+    # All other databases are stored in eaglefaction's config folder. NOTE: This must end with "/" as name is then added to this url.
+    database-url="localhost:3306/"
+
+    # Database file name. Default: "database"
+    database-file-name="database"
+}
+
 #######################################################
 #                                                     #
 #                     Gamestyle                       #
 #                                                     #
 #######################################################
 
+# Allow faction's chest? It is a simple ender chest that every faction's player can access. Default: true
+faction-chest=true
 
 # Turn on friendlyfire in factions? Default: false
 friendlyfire-faction=false
@@ -49,6 +68,9 @@ pvp-logger {
     active=true
     time=60
 
+    # Should timer be shown in the scoreboard (sidebar)? Default: true
+    show-in-scoreboard=true
+
     # Here you can block commands during the fight
     # You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will give the same result
     # "*" = blocks all commands
@@ -60,11 +82,16 @@ pvp-logger {
     ]
 }
 
-# Factions that have been inactive for this amount of time will be removed
-# Sufix determites a type of time: d = days, h = hours, m = minutes, s = seconds (Default: 0)
+# Factions which have been inactive for some amount of time will be removed
+# Sufix determines the type of time: d = days, h = hours, m = minutes, s = seconds (Default: 0)
 # "10d" = factions will be deleted after 10 days
 # "0" = factions will not be deleted
-max-inactive-time="0"
+factions-remover {
+    max-inactive-time="0"
+
+    # Should EF print a message to the chat when faction will be removed?
+    notify-when-removed=true
+}
 
 #######################################################
 #                                                     #
@@ -113,14 +140,20 @@ player-limit {
 #                                                     #
 #######################################################
 
-# Do claims need to be connected to each other? Default: true
+# Require connected claims while claiming? Default: true
 connected-claims=true
 
-# Should blocks be protected in claims before explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
-disable-block-destroy-claims=false
+# Should blocks in CLAIMS be protected from explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
+protect-from-mob-grief=false
 
-# Should blocks be protected in WarZone before explosions and mob-grief?
-disable-block-destroy-warzone=false
+# Should blocks in WarZone be protected from explosions and mob-grief? Default: false
+protect-from-mob-grief-warzone=false
+
+# Should blocks in WarZone be protected from other players? Default: true
+protect-warzone-from-players=false
+
+# Allow explosions by other players in claims. If turned on, TNT cannons can be used to destroy others claims etc. Default: false
+allow-explosions-by-other-players-in-claims=false
 
 # Here you can toggle claiming territories by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
@@ -162,11 +195,24 @@ worlds {
     ]
 }
 
-# Here you can specify which items will NOT be affected by protection system
-# Basically, it is a list of items that a player can use in protected (others) territory
-allowed-items=[
-    "minecraft:sword"
-]
+# Here you can specify which items/blocks will NOT be affected by protection system
+allowed-items-and-blocks {
+
+    # Here you can specify which items players will be able to use in protected territory.
+    items-whitelist=[
+        "minecraft:sword"
+    ]
+
+    # Here you can specify which blocks players will be able to place and destroy
+    place-destroy-whitelist=[
+        ""
+    ]
+
+    # Here you can specify which blocks players will be able to interact with. E.g. machines.
+    interact-whitelist=[
+        "enderio:windmill"
+    ]
+}
 
 #######################################################
 #                                                     #
@@ -220,12 +266,21 @@ power {
 #                                                     #
 #######################################################
 
-spawn {
-    # Allows/denies mob spawning on factions lands. Default: false
-    mobs=false
-    # Should player spawn at faction's home after death? Default: false
-    spawn-at-home-after-death=false
-}
+# Should mobs be spawned in safezone? Default: true NOTE: Hostile mobs are never spawned in safezone.
+spawn-mobs-in-safezone=true
+
+# Should mobs be spawned in warzone? Default: true
+spawn-mobs-in-warzone=true
+# Should hostile mobs be spawned in warzone? Default: true
+spawn-hostile-mobs-in-warzone=true
+
+# Should mobs be spawned in faction's territory? Default: true
+spawn-mobs-in-factions-territory=true
+# Should hostile mobs be spawned in faction's territory? Default: true
+spawn-hostile-mobs-in-factions-territory=true
+
+# Should player be spawned at faction's home after death? Default: false
+spawn-at-home-after-death=false
 
 # Time (seconds) you need to stay still after using /f home
 home-delay=5
@@ -233,7 +288,7 @@ home-delay=5
 # Time (seconds) you need to wait to use home command again.
 home-cooldown=60
 
-# Should it be possible to teleport to home from other worlds?
+# Should it be possible to teleport to faction's home from other worlds?
 home-from-other-worlds=false
 
 # Extra feature which after toggling on blocks teleporting to faction's home if a player just died in own faction's territory.
