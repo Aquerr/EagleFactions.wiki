@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.10.1**:
+Actual for version **0.11.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -29,14 +29,8 @@ Player | Command | `/f info [factionname]` | `eaglefactions.player.info.self` | 
 Player | Commnad | `/f info [factionname]` | `eaglefactions.player.info.others` | Gives access to others info command
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <factionname>` | `eaglefactions.player.ally` | Gives access to ally command
-Player | Command | `/f ally add <factionname>` | `eaglefactions.player.ally.add` | **REMOVED IN 0.10.0**
-Player | Command | `/f ally remove <factionname>` | `eaglefactions.player.ally.remove` | **REMOVED IN 0.10.0**
 Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Gives access to enemy command
-Player | Command | `/f enemy add <factionname>` | `eaglefactions.player.enemy.add` | **REMOVED IN 0.10.0**
-Player | Command | `/f enemy remove <factionname>` | `eaglefactions.player.enemy.remove` | **REMOVED IN 0.10.0**
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
-Player | Command | `/f officer <player>` | `eaglefactions.player.officer` | **REMOVED IN 0.10.0**
-Player | Command | `/f member <player>` | `eaglefactions.player.member` | **REMOVED IN 0.10.0**
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
@@ -51,6 +45,7 @@ Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's f
 Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
 Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
+Player | Command | `/f chest` | `eaglefactions.player.chest` | Opens faction's chest. **Works only in 1.12.2**
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
