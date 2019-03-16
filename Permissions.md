@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.11.0**:
+Actual for version **0.11.2**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -30,6 +30,8 @@ Player | Commnad | `/f info [factionname]` | `eaglefactions.player.info.others` 
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <factionname>` | `eaglefactions.player.ally` | Gives access to ally command
 Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Gives access to enemy command
+Player | Command | `/f promote <player>` | `eaglefactions.player.promote` | Promotes player to higher rank.
+Player | Command | `/f demote <player` | `eaglefactions.player.demote` | Demotes player to lower rank.
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
