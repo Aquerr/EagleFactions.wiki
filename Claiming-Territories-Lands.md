@@ -48,7 +48,9 @@ You can claim 9999 chunks for SafeZone and WarZone. 😄
 ### Eagle Feather 🦅
 
 There is one item in **Eagle Factions** that can bypass chest protection in someone's territory.
-That item is called **Eagle Feather** and can be achieved only by using a command **/f feather**. The idea behind this item was to give admins ability to sell this item in admin-shops or giving it on events etc..
+That item is called **Eagle Feather** and can be achieved only by using a command **/f feather**. 
+
+The idea behind this item was to give admins ability to sell this item in admin-shops or giving it on events etc..
 
 ***
 
