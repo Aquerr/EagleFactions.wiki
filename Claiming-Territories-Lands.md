@@ -9,7 +9,7 @@ Claiming territories is very important thing for you who want to have some sort 
 Claiming gives you:
 - A land where only you and your faction can build in.
 - Other factions will not be able to brake your buildings in the claimed territory.
-- Chest protection. Other factions will not be able to open chests in your faction.
+- Chest protection. Other factions will not be able to open chests in your faction. However, there is one item that can bypass it!
 - If noone from your faction will be in the game then the faction will become locked from others. Noone will be able to enter your factions lands (it can be changed in the config file)
 
 ### Claiming 🎏 
