@@ -16,6 +16,8 @@
 
 🚫 [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
 
+📌 [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
+
 ## Engine 2
 
 🏴 [New Gamestyle](https://github.com/Aquerr/EagleFactions/wiki/Engine-2-Gamestyle)
