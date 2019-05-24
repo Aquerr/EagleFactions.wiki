@@ -19,3 +19,4 @@ Take a look at our wiki below and find what you are looking for!
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * Custom in-faction ranks
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
+* [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
