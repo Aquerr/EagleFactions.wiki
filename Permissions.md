@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.11.2**:
+Actual for version **0.12.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -34,6 +34,7 @@ Player | Command | `/f promote <player>` | `eaglefactions.player.promote` | Prom
 Player | Command | `/f demote <player` | `eaglefactions.player.demote` | Demotes player to lower rank.
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
 Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
+Player | Command | `/f squareclaim <radius>` | `eaglefactions.player.radiusclaim` | Claims territories in radius.
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
 Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Unclaims all lands
@@ -54,6 +55,7 @@ Player | Command | `/f chest` | `eaglefactions.player.chest` | Opens faction's c
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
 **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
+**Admin** | Command | `/f debug` | `eaglefactions.admin.debug` | Toggles Debug Mode
 **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone
 **Admin** | Build | Not a command | `eaglefactions.warzone.build` | Allows building in the WarZone
 **Admin** | Interact | Not a command | `eaglefactions.safezone.interact` | Allows using chests, levers etc. in the SafeZone _**NOTE: Needed for block placing**_
