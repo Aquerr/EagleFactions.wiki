@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.11.0**
+Config file **actual for 0.12.0**
 ```
 #######################################################
 ##                                                   ##
@@ -140,8 +140,8 @@ player-limit {
 #                                                     #
 #######################################################
 
-# Require connected claims while claiming? Default: true
-connected-claims=true
+# Require connected claims while claiming? Default: false
+connected-claims=false
 
 # Should blocks in CLAIMS be protected from explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
 protect-from-mob-grief=false
@@ -154,6 +154,9 @@ protect-warzone-from-players=false
 
 # Allow explosions by other players in claims. If turned on, TNT cannons can be used to destroy others claims etc. Default: false
 allow-explosions-by-other-players-in-claims=false
+
+# Should map command display player's faction's claims only? NOTE: SafeZone and WarZone is always visible. Default: false
+show-only-player-faction-claims-in-map=false
 
 # Here you can toggle claiming territories by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
@@ -238,6 +241,9 @@ colored-tags-allowed=true
 # You can even color these character by using ampersand color codes. For example: "&4[" will give you a red square bracket [
 faction-prefix-start="["
 faction-prefix-end="]"
+
+# Should messages from other factions be visible in the chat while switching to "faction" or "alliance" chat ?
+suppress-other-factions-messages-while-in-team-chat=false
 
 #######################################################
 #                                                     #
