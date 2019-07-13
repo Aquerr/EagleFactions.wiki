@@ -6,6 +6,8 @@
 
 📄 [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
 
+📦 [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
+
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
 ⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
