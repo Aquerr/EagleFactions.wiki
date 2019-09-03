@@ -6,7 +6,7 @@ Here you can find all informations about how to attack/destroy enemy factions.
 
 ## Destroying claims :boom: 
 
-Before you will get to know how to unclaimed/attack someone’s claim you need to know how the current mechanics work.
+Before you will get to know how to unclaim/attack someone’s claim you need to know how the current attack mechanics works.
 
 You can attack other factions’ lands only if:
 - You are a leader or an officer
