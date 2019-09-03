@@ -10,7 +10,7 @@ Before you will get to know how to unclaim/attack someone’s claim you need to 
 
 You can attack other factions’ lands only if:
 - You are a leader or an officer
-- Their power is lower than 20% of their max power.
+- Attacked faction power is lower than 20% of their max power.
 - Your faction’s power is higher than their power.
 
 **Ok, but how do I do it?**
@@ -21,7 +21,7 @@ You will need to wait **10 seconds** in the same chunk until the claim will be d
 
 ## If you will be attacked :dagger: 
 
-If someone will attack your claim by typing **/f attack**, your claiming command will be blocked for **2 min**.
+If someone attacks your claim by typing **/f attack**, your claiming command will be blocked for **2 min**.
 Each usage of attack command will reset the wait time to 2 min.
 
 **Right now, nothing will happen if you lose all your claims**
