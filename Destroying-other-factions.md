@@ -15,7 +15,7 @@ You can attack other factions’ lands only if:
 
 **Ok, but how do I do it?**
 
-To destroy other factions’ lands, stand yourself in a claim you want to destroy and type **/f attack**.
+To destroy other factions’ lands, stand in a claim you want to destroy and type **/f attack**.
 
 You will need to wait **10 seconds** in the same chunk until the claim will be destroyed. If you move to the next chunk while waiting, then the command will be stopped.
 
