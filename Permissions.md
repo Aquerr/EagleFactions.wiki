@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.12.0**:
+Actual for version **0.13.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -41,14 +41,14 @@ Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Unclaim
 Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim you are currently standing in
 Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
-Player | Command | `/f home` | `eaglefactions.player.home` | Teleports to faction's home
+Player | Command | `/f home [<faction name>]` | `eaglefactions.player.home` | Teleports to faction's home
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home
 Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's flags. Can be used only by faction's leader.
 Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
 Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
-Player | Command | `/f chest` | `eaglefactions.player.chest` | Opens faction's chest. **Works only in 1.12.2**
+Player | Command | `/f chest [<faction name>]` | `eaglefactions.player.chest` | Opens faction's chest. **Works only in 1.12.2**
 Player | Command | `/f desc <description>` | `eaglefactions.player.description` | Changes faction's description
 Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` | Changes faction's motd
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
