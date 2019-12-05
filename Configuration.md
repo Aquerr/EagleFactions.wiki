@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.12.0**
+Config file **actual for 0.13.0**
 ```
 #######################################################
 ##                                                   ##
@@ -17,7 +17,7 @@ language-file=english.conf
 
 storage {
     # Which storage type should be used?
-    # Available storage types: "hocon", "h2", "mysql"
+    # Available storage types: "hocon", "h2", "mysql", "mariadb"
     type="hocon"
 
     # If you are using a SQL database then you can setup a username and password for your connection here.
@@ -28,8 +28,8 @@ storage {
     # All other databases are stored in eaglefaction's config folder. NOTE: This must end with "/" as name is then added to this url.
     database-url="localhost:3306/"
 
-    # Database file name. Default: "database"
-    database-file-name="database"
+    # Database file name. Default: "eaglefactions"
+    database-file-name="eaglefactions"
 }
 
 #######################################################
@@ -150,13 +150,16 @@ protect-from-mob-grief=false
 protect-from-mob-grief-warzone=false
 
 # Should blocks in WarZone be protected from other players? Default: true
-protect-warzone-from-players=false
+protect-warzone-from-players=true
 
 # Allow explosions by other players in claims. If turned on, TNT cannons can be used to destroy others claims etc. Default: false
 allow-explosions-by-other-players-in-claims=false
 
 # Should map command display player's faction's claims only? NOTE: SafeZone and WarZone is always visible. Default: false
 show-only-player-faction-claims-in-map=false
+
+# Display entering faction phrase? Default: true
+show-faction-enter-phrase=true
 
 # Here you can toggle claiming territories by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
@@ -199,6 +202,9 @@ worlds {
 }
 
 # Here you can specify which items/blocks will NOT be affected by protection system
+# Regex is fully supported.
+# E.g. enderio:.* will whitelist all items and blocks from Ender IO.
+# E.g. thermal.*:.* will whitelist all items and blocks from any mod that starts with word "thermal"
 allowed-items-and-blocks {
 
     # Here you can specify which items players will be able to use in protected territory.
@@ -242,8 +248,16 @@ colored-tags-allowed=true
 faction-prefix-start="["
 faction-prefix-end="]"
 
+# What chat prefix should non-faction players have? Default: None.
+# This value is concatenated in the following way: faciton-prefix-start + non-faction-player-prefix + faction-prefix-end
+# This value can be used with minecraft color codes.
+non-faction-player-prefix=""
+
 # Should messages from other factions be visible in the chat while switching to "faction" or "alliance" chat ?
 suppress-other-factions-messages-while-in-team-chat=false
+
+# Display messages from protection system in the chat? Example message: "You don't have access to do this" Default: true
+display-protection-system-messages=true
 
 #######################################################
 #                                                     #
@@ -271,6 +285,9 @@ power {
 #                  Spawning & Home                    #
 #                                                     #
 #######################################################
+
+# Can faction home be placed outside the faction claim? Default: false
+can-place-home-outside-faction-claim=false
 
 # Should mobs be spawned in safezone? Default: true NOTE: Hostile mobs are never spawned in safezone.
 spawn-mobs-in-safezone=true
@@ -301,6 +318,39 @@ home-from-other-worlds=false
 block-home-after-death-in-own-faction {
     toggled=false
     time=60
+}
+
+#######################################################
+#                                                     #
+#                  Dynmap Integration                 #
+#                                                     #
+#######################################################
+
+dynmap {
+    # Enables Dynmap Integration
+    enabled=false
+
+    ### Customization (you can pick the colors on HEX color pciker)
+    # Color of faction that isn't Safe or War zone
+    faction-color=0x00FF00
+
+    # Color of SafeZone faction
+    safezone-color=0x800080
+
+    # Color of WarZone faction
+    warzone-color=0xFF0000
+
+    # Icon of the faction home marker. Full icon list is located at
+    # https://github.com/webbukkit/DynmapCore/blob/master/src/main/java/org/dynmap/markers/impl/MarkerAPIImpl.java#L65-L74
+    faction-home-marker="greenflag"
+
+    ### Factions privacy (Information showed in faction description showed in an infowindow)
+
+    # Shows the faction's leader
+    show-faction-leader=true
+
+    # Shows info about faction members
+    members-info=true
 }
 ```
 
