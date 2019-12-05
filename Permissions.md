@@ -48,7 +48,7 @@ Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's f
 Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
 Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
-Player | Command | `/f chest [<faction name>]` | `eaglefactions.player.chest` | Opens faction's chest. **Works only in 1.12.2**
+Player | Command | `/f chest [<faction name>]` | `eaglefactions.player.chest` | Opens faction's chest.
 Player | Command | `/f desc <description>` | `eaglefactions.player.description` | Changes faction's description
 Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` | Changes faction's motd
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
