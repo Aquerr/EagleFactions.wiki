@@ -10,7 +10,7 @@ At this moment you can use following storage types:
 
 **Database storage:**
  - H2 **(Recommended)**
- - MySQL **(Tested with 8.x.x)**
- - MariaDB **(Tested with 10.4.8)**
+ - MySQL **(8.x.x)**
+ - MariaDB **(10.x.x)**
 
 Default storage type used by Eagle Factions is **HOCON**.
