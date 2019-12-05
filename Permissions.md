@@ -24,9 +24,9 @@ Player | Command | `/f invite <player>` | `eaglefactions.player.invite` | Gives 
 Player | Command | `/f join <factionname>` | `eaglefactions.player.join` | Gives access to join command
 Player | Command | `/f kick <player>` | `eaglefactions.player.kick` | Gives access to kick command
 Player | Command | `/f version` | `eaglefactions.player.version` | Gives access to version command
-Player | Command | `/f info [factionname]` | `eaglefactions.player.info` | Gives access to info commands
-Player | Command | `/f info [factionname]` | `eaglefactions.player.info.self` | Gives access to self info command
-Player | Commnad | `/f info [factionname]` | `eaglefactions.player.info.others` | Gives access to others info command
+Player | Command | `/f info <factionname>` | `eaglefactions.player.info` | Gives access to info commands
+Player | Command | `/f info <factionname>` | `eaglefactions.player.info.self` | Gives access to self info command
+Player | Commnad | `/f info <factionname>` | `eaglefactions.player.info.others` | Gives access to others info command
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <factionname>` | `eaglefactions.player.ally` | Gives access to ally command
 Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Gives access to enemy command
@@ -41,14 +41,14 @@ Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Unclaim
 Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim you are currently standing in
 Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
-Player | Command | `/f home [<faction name>]` | `eaglefactions.player.home` | Teleports to faction's home
+Player | Command | `/f home [<factionname>]` | `eaglefactions.player.home` | Teleports to faction's home
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home
 Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's flags. Can be used only by faction's leader.
 Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
 Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
-Player | Command | `/f chest [<faction name>]` | `eaglefactions.player.chest` | Opens faction's chest.
+Player | Command | `/f chest [<factionname>]` | `eaglefactions.player.chest` | Opens faction's chest.
 Player | Command | `/f desc <description>` | `eaglefactions.player.description` | Changes faction's description
 Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` | Changes faction's motd
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
