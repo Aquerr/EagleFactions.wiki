@@ -7,7 +7,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
 ## List of Permissions 🔏
-Actual for version **0.13.0**:
+Actual for version **0.13.1**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
