@@ -1,4 +1,25 @@
-EagleFactions allows you to choose how factions data should be stored.
+Eagle Factions allows you to choose how factions data is stored.
+
+You can specify what storage type should be used in the **Settings.conf** configuration file.
+
+```
+storage {
+    # Which storage type should be used?
+    # Available storage types: "hocon", "h2", "mysql", "mariadb"
+    type="hocon"
+
+    # If you are using a SQL database then you can setup a username and password for your connection here.
+    username="sa"
+    password="admin"
+
+    # Database url. If you are using MySQL then this field will be used to determine the url of the database. E.g. localhost:3306/ + database-file-name
+    # All other databases are stored in eaglefaction's config folder. NOTE: This must end with "/" as name is then added to this url.
+    database-url="localhost:3306/"
+
+    # Database file name. Default: "eaglefactions"
+    database-file-name="eaglefactions"
+}
+```
 
 ***
 
