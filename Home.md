@@ -22,3 +22,4 @@ Take a look at our wiki below and find what you are looking for!
 * Custom in-faction ranks
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
 * [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
+* [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
