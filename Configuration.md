@@ -1,6 +1,6 @@
 ## Configuration
 
-Main config file will be generated after server start. Ths file contains all configs which are used by **Eagle Factions**. You can change this as you need.
+Main config file will be generated after server start. Ths file contains all configs which are used by **Eagle Factions**. You can change them as you need.
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
