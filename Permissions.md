@@ -31,6 +31,7 @@ Player | Command | `/f info <factionname>` | `eaglefactions.player.info.self` | 
 Player | Commnad | `/f info <factionname>` | `eaglefactions.player.info.others` | Gives access to others info command
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <factionname>` | `eaglefactions.player.ally` | Gives access to ally command
+Player | Command | `/f truce <factionname>` | `eaglefactions.player.truce` | Gives access to truce command
 Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Gives access to enemy command
 Player | Command | `/f promote <player>` | `eaglefactions.player.promote` | Promotes player to higher rank.
 Player | Command | `/f demote <player` | `eaglefactions.player.demote` | Demotes player to lower rank.
