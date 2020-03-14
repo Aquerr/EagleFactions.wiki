@@ -20,6 +20,7 @@
 📌 [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 
 [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
+ * [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
 
 ## Engine 2
 
