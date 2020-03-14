@@ -21,6 +21,8 @@
 
 📌 [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 
+[Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
+
 ## Engine 2
 
 🏴 [New Gamestyle](https://github.com/Aquerr/EagleFactions/wiki/Engine-2-Gamestyle)
