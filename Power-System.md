@@ -6,9 +6,9 @@
 
 ### Power increment ⬆️ 
 
-You can gain power **just by playing** on the server ⛏ . Each minute on the server gives you some power.
+You can gain power **just by playing** on the server ⛏ . Each minute on the server gives you some power **(Default: 0.04)**.
 
-Also you are able to gain power by **killing other players** ⚔️ . The power given after killing someone is much higher than the "incrementing" one.
+Also you are able to gain power by **killing other players** ⚔️ . The power given after killing someone is much higher than the "incrementing" one **(Default: 2)**.
 
 ***
 
@@ -16,7 +16,9 @@ Also you are able to gain power by **killing other players** ⚔️ . The power 
 
 Well, if there is power gaining so there must be something that will decrease player's power.
 
-**On players death**, big amount of power will be taken away. *__So please, be careful!__*
+**On players death**, some amount of power (Default: 2) will be taken away. *__So please, be careful!__*
+
+**Killing friendly players** is considered as bad behaviour if **friendly fire** is turned on. A penalty will be imposed on those who commit fratricide **(Default: 1)**.
 
 ***
 
