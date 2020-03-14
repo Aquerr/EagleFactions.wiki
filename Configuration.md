@@ -4,16 +4,27 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.13.1**
+Config file **actual for 0.14.1**
 ```
-#######################################################
-##                                                   ##
-##            EAGLE FACTIONS MAIN CONFIG             ##
-##                                                   ##
-#######################################################
+###########################################################################
+##                                                                       ##
+##    ______            _        ______         _   _                    ##
+##   |  ____|          | |      |  ____|       | | (_)                   ##
+##   | |__   __ _  __ _| | ___  | |__ __ _  ___| |_ _  ___  _ __  ___    ##
+##   |  __| / _` |/ _` | |/ _ \ |  __/ _` |/ __| __| |/ _ \| '_ \/ __|   ##
+##   | |___| (_| | (_| | |  __/ | | | (_| | (__| |_| | (_) | | | \__ \   ##
+##   |______\__,_|\__, |_|\___| |_|  \__,_|\___|\__|_|\___/|_| |_|___/   ##
+##                 __/ |                                                 ##
+##                |___/                                                  ##
+##                                                                       ##
+##                                                                       ##
+##                  Simple yet powerful factions plugin                  ##
+##                           Version: 0.14.1                             ##
+##                                                                       ##
+###########################################################################
 
-# Here you can choose a language file that should be used for text message that comes from the plugin.
-language-file=english.conf
+# Here you can choose a language file that should be used for plugin text messages. Default: english.conf
+language-file="english.conf"
 
 storage {
     # Which storage type should be used?
@@ -38,11 +49,14 @@ storage {
 #                                                     #
 #######################################################
 
-# Allow faction's chest? It is a simple ender chest that every faction's player can access. Default: true
+# Allow faction's chest? Faction chest is a simple "ender chest" that every faction member has access to by typing "/f chest". Default: true
 faction-chest=true
 
 # Turn on friendlyfire in factions? Default: false
 friendlyfire-faction=false
+
+# Turn on friendlyfire between truces? Default: true
+friendlyfire-truce=true
 
 # Turn on friendlyfire between alliances? Default: false
 friendlyfire-alliance=false
@@ -59,8 +73,11 @@ attack-time=10
 # Block entering to faction's land if players of that faction are offline. Default: true
 block-entering-faction-while-offline=true
 
-# Block entering to the SafeZone from the WarZone. Default: false
+# Block entering SafeZone territory from WarZone territory. Default: false
 block-safezone-from-warzone=false
+
+# Percentage damage reduction that player is getting in his/her own territory. Default: 10.
+percentage-damage-reduction-in-own-territory=10
 
 # Here you can turn on/off PVP-Logger & change the time (seconds)
 # when player will be able to disconnect after being attacked.
@@ -140,8 +157,9 @@ player-limit {
 #                                                     #
 #######################################################
 
-# Require connected claims while claiming? Default: false
-connected-claims=false
+# Should blocks in Wilderness be protected from players? Default: false
+# When switched to "true", players need to claim territory first to build in it.
+protect-wilderness-from-players=false
 
 # Should blocks in CLAIMS be protected from explosions and mob-grief? (NOTE: This node does not apply to SafeZone. SafeZone is always protected.)
 protect-from-mob-grief=false
@@ -161,6 +179,9 @@ show-only-player-faction-claims-in-map=false
 # Display entering faction phrase? Default: true
 show-faction-enter-phrase=true
 
+# Require connected claims while claiming? Default: false
+connected-claims=false
+
 # Here you can toggle claiming territories by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
 claiming-by-items {
@@ -179,26 +200,6 @@ claiming-by-items {
 delayed-claim {
     toggled=false
     claiming-time=10
-}
-
-# The following node allows you to set which world is claimable, safezone, warzone or not claimable at all.
-# NOTE: New worlds detected by the plugin will be set as claimable worlds.
-worlds {
-    CLAIMABLE=[
-        "world"
-    ]
-
-    NOT_CLAIMABLE=[
-        "city_world"
-    ]
-
-    SAFE_ZONE=[
-        "safezone_world"
-    ]
-
-    WAR_ZONE=[
-        "warzone_world"
-    ]
 }
 
 # Here you can specify which items/blocks will NOT be affected by protection system
