@@ -4,10 +4,12 @@ Here you can find the list of all permissions in **Eagle Factions**. 🦅
 
 Plugin is constantly updating so the list **may be changed in the future**.
 
-Also, take a look at `/f flags` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
+Also, take a look at `/f perms` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
+
+**For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/common/src/main/java/io/github/aquerr/eaglefactions/common/PluginPermissions.java).
 
 ## List of Permissions 🔏
-Actual for version **0.13.1**:
+Actual for version **0.14.1**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -33,7 +35,7 @@ Player | Command | `/f enemy <factionname>` | `eaglefactions.player.enemy` | Giv
 Player | Command | `/f promote <player>` | `eaglefactions.player.promote` | Promotes player to higher rank.
 Player | Command | `/f demote <player` | `eaglefactions.player.demote` | Demotes player to lower rank.
 Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | Transfer leadership of the faction
-Player | Command | `/f claim` | `eaglefactions.player.claim` | Claims a land where a player is currently standing
+Player | Command | `/f claim <factionname>` | `eaglefactions.player.claim` | Claims a land where a player is currently standing.
 Player | Command | `/f squareclaim <radius>` | `eaglefactions.player.radiusclaim` | Claims territories in radius.
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
@@ -43,8 +45,8 @@ Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. 
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
 Player | Command | `/f home [<factionname>]` | `eaglefactions.player.home` | Teleports to faction's home
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
-Player | Command | `/f coords` | `eaglefactions.player.coords` | Shows coordinates of all faction's members and faction's home
-Player | Command | `/f flags` | `eaglefactions.player.flags` | Shows faction's flags. Can be used only by faction's leader.
+Player | Command | `/f coords <factionname>` | `eaglefactions.player.coords` | Shows coordinates of all faction's members, faction's home and nearest faction territory.
+Player | Command | `/f perms` | `eaglefactions.player.perms` | Shows faction's perms. Can be used only by faction's leader.
 Player | Command | `/f rename <name>` | `eaglefactions.player.rename` | Changes faction's name
 Player | Command | `/f tag <tag>` | `eaglefactions.player.tag` | Changes faction's tag
 Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | Allows chaning tag's color.
