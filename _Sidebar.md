@@ -5,6 +5,7 @@
 💾 [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 
 📄 [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
+ * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
 
 📦 [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
 
