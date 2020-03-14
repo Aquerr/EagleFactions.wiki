@@ -13,6 +13,7 @@ Take a look at our wiki below and find what you are looking for!
 * [First Steps](https://github.com/Aquerr/EagleFactions/wiki/First-Steps)
     * [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
     * [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
+      * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
     * [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
 * [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
