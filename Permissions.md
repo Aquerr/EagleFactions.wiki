@@ -9,7 +9,7 @@ Also, take a look at `/f perms` command. By using it, You can setup what your te
 **For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/common/src/main/java/io/github/aquerr/eaglefactions/common/PluginPermissions.java).
 
 ## List of Permissions 🔏
-Actual for version **0.14.1**:
+Actual for version **0.15.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -45,6 +45,7 @@ Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim
 Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
 Player | Command | `/f home [<factionname>]` | `eaglefactions.player.home` | Teleports to faction's home
+Player | Extra | Not a command | `eaglefactions.player.home.nodelay` | Ignores the home teleport delay time
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords <factionname>` | `eaglefactions.player.coords` | Shows coordinates of all faction's members, faction's home and nearest faction territory.
 Player | Command | `/f perms` | `eaglefactions.player.perms` | Shows faction's perms. Can be used only by faction's leader.
@@ -60,6 +61,7 @@ Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` 
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
 **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
+**Admin** | Command | `/f regen <factionname>` | `eaglefactions.admin.regen` | Disbands the given faction and then regenerate its claimed chunks
 **Admin** | Command | `/f debug` | `eaglefactions.admin.debug` | Toggles Debug Mode
 **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone
 **Admin** | Build | Not a command | `eaglefactions.warzone.build` | Allows building in the WarZone
