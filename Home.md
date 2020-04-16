@@ -11,14 +11,15 @@ Take a look at our wiki below and find what you are looking for!
 ## Menu
 
 * [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
-    * [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
-      * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
-    * [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
+  * [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
+    * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
+  * [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
+    * [Transfering data to different storage](https://github.com/Aquerr/EagleFactions/wiki/Backups-and-Transfering-data)
 * [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
-    * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
+  * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
-* Custom in-faction ranks
+* ~~Custom in-faction ranks~~
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
 * [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 * [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)

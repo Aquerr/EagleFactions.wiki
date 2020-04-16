@@ -4,6 +4,7 @@
  * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
 
 📦 [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
+ * [Transfering data to different storage](https://github.com/Aquerr/EagleFactions/wiki/Backups-and-Transfering-data)
 
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 

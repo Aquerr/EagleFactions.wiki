@@ -55,7 +55,8 @@ Player | Command | `/f tagcolor <color>` | `eaglefactions.player.tagcolor` | All
 Player | Command | `/f chest [<factionname>]` | `eaglefactions.player.chest` | Opens faction's chest.
 Player | Command | `/f desc <description>` | `eaglefactions.player.description` | Changes faction's description
 Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` | Changes faction's motd
-**Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
+**Admin** | Command | `/f createbackup` | `eaglefactions.admin.backup.create` | Creates backup of Eagle Factions data
+**Admin** | Command | `/f restorebackup <name>` | `eaglefactions.admin.backup.restore` | Restores the given Eagle Factions backup
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
@@ -63,6 +64,7 @@ Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` 
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
 **Admin** | Command | `/f regen <factionname>` | `eaglefactions.admin.regen` | Disbands the given faction and then regenerate its claimed chunks
 **Admin** | Command | `/f debug` | `eaglefactions.admin.debug` | Toggles Debug Mode
+**Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
 **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone
 **Admin** | Build | Not a command | `eaglefactions.warzone.build` | Allows building in the WarZone
 **Admin** | Interact | Not a command | `eaglefactions.safezone.interact` | Allows using chests, levers etc. in the SafeZone _**NOTE: Needed for block placing**_
