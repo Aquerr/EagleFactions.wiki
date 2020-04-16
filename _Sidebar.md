@@ -1,5 +1,3 @@
-## Engine 1
-
 💾 [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 
 📄 [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
@@ -21,7 +19,3 @@
 
 [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
  * [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
-
-## Engine 2
-
-🏴 [New Gamestyle](https://github.com/Aquerr/EagleFactions/wiki/Engine-2-Gamestyle)
