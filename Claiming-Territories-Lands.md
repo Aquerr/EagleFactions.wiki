@@ -30,6 +30,8 @@ You can use **/f squareclaim <radius>** command to claim a big amount of claims 
 
 You can even claim territories in **/f map** command by clicking the territories with your mouse.
 
+Eagle Factions provides a simple internal faction system as well. You can read more about it on [this page](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming).
+
 ### Claim Limit 🛑 
 
 There must be something that can limit the amount of claims a faction can have.
@@ -61,10 +63,10 @@ Then, you can either stand in the chunk you want as SafeZone and type **/f claim
 
 You can claim 9999 chunks for SafeZone and WarZone. 😄 
 
-### Eagle Feather 🦅
+### Eagle's Feather 🦅
 
-There is one item in **Eagle Factions** that can bypass chest protection in someone's territory.
-That item is called **Eagle Feather** and can be achieved only by using a special command **/f feather**. 
+There is one item in **Eagle's Factions** that can bypass chest protection in someone's territory.
+That item is called **Eagle's Feather** and can be achieved only by using a special command **/f feather**. 
 
 The idea behind this item was to give admins ability to sell this item in admin-shops or giving it away on events etc..
 
