@@ -5,6 +5,7 @@ Main config file will be generated after server start. Ths file contains all con
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
 Config file **actual for 0.15.0**
+
 ```
 ###########################################################################
 ##                                                                       ##
@@ -24,6 +25,7 @@ Config file **actual for 0.15.0**
 ###########################################################################
 
 # Here you can choose a language file that should be used for plugin text messages. Default: english.conf
+# Check here what languages are currently available -> https://github.com/Aquerr/EagleFactions/tree/master/common/src/main/resources/assets/eaglefactions/messages
 language-file="english.conf"
 
 storage {
@@ -266,8 +268,16 @@ allowed-items-and-blocks {
 # Available Options: "tag", "name", "none"
 faction-prefix=tag
 
-# Should player rank from faction (like "leader" or "office") be displayed in chat? Default: true
-faction-rank=true
+# This config node let's you specify which faction ranks will be showed in the chat.
+# Simply remove a rank from the list and it will not be shown in the chat before player's nickname.
+# Available ranks: LEADER, OFFICER, MEMBER, RECRUIT
+# Default: All ranks are always visible.
+# Note: Make sure ranks letters are in uppercase.
+visible-ranks {
+    global-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
+    alliance-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
+    faction-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
+}
 
 # Should faction's prefix show fist in the message or faction's rank? Default: true
 # Change it to false if you want faction's rank to be displayed first.
@@ -282,8 +292,8 @@ faction-prefix-start="["
 faction-prefix-end="]"
 
 # The chat prefix of non-faction player. Default: None.
-# This value is concatenated in the following way: faciton-prefix-start + non-faction-player-prefix + faction-prefix-end
-# This value can be used with minecraft color codes.
+# You need to explicitly write here [ and ] if you want them in the prefix.
+# Minecraft color codes are supported.
 non-faction-player-prefix=""
 
 # Should messages from other factions be visible in the chat while switching to "faction" or "alliance" chat?
