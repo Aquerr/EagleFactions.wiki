@@ -9,6 +9,7 @@
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
 ⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
+ * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
 
 💀 [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 

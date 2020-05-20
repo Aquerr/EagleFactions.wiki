@@ -17,6 +17,7 @@ Take a look at our wiki below and find what you are looking for!
     * [Transfering data to different storage](https://github.com/Aquerr/EagleFactions/wiki/Backups-and-Transfering-data)
 * [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
+    * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
   * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * ~~Custom in-faction ranks~~
