@@ -6,10 +6,14 @@
 📦 [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
  * [Transfering data to different storage](https://github.com/Aquerr/EagleFactions/wiki/Backups-and-Transfering-data)
 
+🏰 [Creating & Managing Faction](https://github.com/Aquerr/EagleFactions/wiki/Managing-Faction)
+
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
 ⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
  * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
+
+🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
 
 💀 [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 
@@ -19,5 +23,5 @@
 
 📌 [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 
-[Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
- * [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
+🔗 [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
+ * 🗺️ [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)

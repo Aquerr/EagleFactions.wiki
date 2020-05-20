@@ -15,10 +15,12 @@ Take a look at our wiki below and find what you are looking for!
     * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
   * [Storage](https://github.com/Aquerr/EagleFactions/wiki/Storage)
     * [Transfering data to different storage](https://github.com/Aquerr/EagleFactions/wiki/Backups-and-Transfering-data)
+* [Creating & Managing Faction](https://github.com/Aquerr/EagleFactions/wiki/Managing-Faction)
 * [Power System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
     * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
   * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
+* [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * ~~Custom in-faction ranks~~
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)

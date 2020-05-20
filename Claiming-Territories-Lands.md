@@ -1,8 +1,8 @@
-## ⛰ Claiming Territories ⛰ 
+## ⛰ Claiming Territories ⛰
 
 Let's talk about how claiming system works.
 
-### General 📄 
+### General 📄
 
 Claiming territories is very important thing for you who want to have some sort of protection in your faction.
 
@@ -16,7 +16,7 @@ Territory claiming in Eagle Factions is **chunk-based**. That means, when prefor
 
 It is **NOT** possible to claim only few blocks within a chunk.
 
-### Claiming 🎏 
+### Claiming 🎏
 
 The only persons who can claim territories are **leaders and officers**.
 
@@ -32,7 +32,7 @@ You can even claim territories in **/f map** command by clicking the territories
 
 Eagle Factions provides a simple internal faction system as well. You can read more about it on [this page](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming).
 
-### Claim Limit 🛑 
+### Claim Limit 🛑
 
 There must be something that can limit the amount of claims a faction can have.
 In **Eagle Factions** the maximum amount of claims is based on faction's power.
@@ -41,11 +41,11 @@ In **Eagle Factions** the maximum amount of claims is based on faction's power.
 
 If there are 4 players in a faction and each of them has power equal to 5 then the faction will be able to claim **4*5=20** territories.
 
-_**It is really not that hard to understand isn't it?!**_ 😄 
+_**It is really not that hard to understand isn't it?!**_ 😄
 
 So, if you want to have more claims, simply invite more people to your faction.
 
-### ☮️ SafeZone & WarZone ⚔️ 
+### ☮️ SafeZone & WarZone ⚔️
 
 There are two predefined factions which already exists when your server is starting.
 
