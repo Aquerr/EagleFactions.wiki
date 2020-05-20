@@ -51,7 +51,7 @@ Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim
 Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
 Player | Command | `/f home [<faction>]` | `eaglefactions.player.home` | Teleports to faction's home
-Player | Extra | Not a command | `eaglefactions.player.home.nodelay` | Ignores the home teleport delay time
+Player | Extra | Not a command | `eaglefactions.admin.home.nodelay` | Ignores the home teleport delay time
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords <faction>` | `eaglefactions.player.coords` | Shows coordinates of all faction's members, faction's home and nearest faction territory.
 Player | Command | `/f perms` | `eaglefactions.player.perms` | Shows faction's perms. Can be used only by faction's leader.
