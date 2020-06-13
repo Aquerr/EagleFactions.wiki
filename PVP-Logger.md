@@ -1,12 +1,12 @@
 ## General
-PVP-Logger is a feature that you can enable/disable in **Eagle Factions**.
+PVP-Logger is a feature that can be enabled/disabled in **Eagle Factions**.
 
-PVP-Logger prevents players from disconnecting (escaping). ⚔️
+PVP-Logger is a mechanism that prevents players from disconnecting (escaping) during a fight. ⚔️
 You can even specify which commands should be blocked druing a fight.
 
-Player who disconnects during a fight will be punished and killed. 💀
+Shortly speaking, players who disconnects during a fight will be punished and killed. 💀
 
-## Code snippet from the config file
+## Snippet from the config file
 
 ```
 # Here you can turn on/off PVP-Logger & change the time (seconds)
