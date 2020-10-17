@@ -8,7 +8,7 @@ We strongly recommend to use the most **latest version** in case to avoid bugs a
 ***
 
 
-After downloading, go into your server directory and place **EagleFactions-vX.X.X.jar** in your **mods** folder. We are assuming you have set up your sever already.
+After downloading, go to your server directory and place **EagleFactions-vX.X.X.jar** in your **mods** folder. We are assuming you have set up your sever already.
 
 After placting .jar file in your **mods** folder, you can simply run your server to generate EagleFactions files.
 
