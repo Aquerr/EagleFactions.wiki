@@ -1,8 +1,8 @@
 ## Installation
 
-Firstly you need to download one of the versions from our [Download Page](https://github.com/Aquerr/EagleFactions/releases).
+Firstly, you need to download one of the versions from our [Download Page](https://github.com/Aquerr/EagleFactions/releases).
 
-We strongly recommend to use the most **latest version** in case to avoid bugs and issues.
+It is strongly recommend to use the **latest version** in case to avoid bugs and issues.
 
 
 ***
