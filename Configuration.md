@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.15.0**
+Config file **actual for 0.15.3**
 
 ```
 ###########################################################################
@@ -20,7 +20,7 @@ Config file **actual for 0.15.0**
 ##                                                                       ##
 ##                                                                       ##
 ##                  Simple yet powerful factions plugin                  ##
-##                           Version: 0.15.0                             ##
+##                           Version: 0.15.3                             ##
 ##                                                                       ##
 ###########################################################################
 
@@ -66,11 +66,22 @@ friendlyfire-alliance=false
 # Should Attack Command be available only at night? Default: false
 attack-only-at-night=false
 
-# How many percentage of its max power a faction needs to have so the others will be able to attack it with /f attack command. Default: 20 (percentage)
+# What percentage of its max power a faction needs to have so that other factions are able to attack it with /f attack command. Default: 20 (percentage)
+# Example: Let's say, faction max power is 50 and the attack-min-power-percentage=20. Then such faction will need to have 10 power to be vulnerable to get attacked.
 attack-min-power-percentage=20
 
 # How much time should it take to destroy enemy claim (in seconds)? Default: 10
 attack-time=10
+
+# Informs the attacked faction about what claim is being attacked by an enemy. Default: true
+inform-about-attack=true
+# Shows coordinates of the attacked claim to the attacked faction. Default: true
+show-attacked-claim=true
+
+#Informs the attacked faction about destroyed claim (after successful attack). Default: true
+inform-about-destroy=true
+# Shows the coordinates of the destroyed claim to the attacked faction. Default: true
+show-destroyed-claim=true
 
 # Block entering to faction's land if players of that faction are offline. Default: true
 block-entering-faction-while-offline=true
