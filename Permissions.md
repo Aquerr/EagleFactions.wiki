@@ -9,7 +9,7 @@ Also, take a look at `/f perms` command. By using it, You can setup what your te
 **For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/common/src/main/java/io/github/aquerr/eaglefactions/common/PluginPermissions.java).
 
 ## List of Permissions 🔏
-Actual for version **0.15.0**:
+Actual for version **0.15.4**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -65,6 +65,7 @@ Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` 
 **Admin** | Command | `/f restorebackup <name>` | `eaglefactions.admin.backup.restore` | Restores the given Eagle Factions backup
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
+**Admin** | Permission | Not a command | `eaglefactions.adminmode` | Gives constant admin mode (acess to protected claims)
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
 **Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
