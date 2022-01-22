@@ -6,7 +6,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 
 Also, take a look at `/f perms` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
-**For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/common/src/main/java/io/github/aquerr/eaglefactions/common/PluginPermissions.java).
+**For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/src/main/java/io/github/aquerr/eaglefactions/PluginPermissions.java).
 
 ## List of Permissions 🔏
 Actual for version **0.16.0**:
