@@ -9,7 +9,7 @@ Also, take a look at `/f perms` command. By using it, You can setup what your te
 **For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/master/common/src/main/java/io/github/aquerr/eaglefactions/common/PluginPermissions.java).
 
 ## List of Permissions 🔏
-Actual for version **0.15.4**:
+Actual for version **0.16.0**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -39,6 +39,7 @@ Player | Command | `/f setleader <player>` | `eaglefactions.player.setleader` | 
 Player | Command | `/f claims <faction>` | `eaglefactions.player.claims` | View claims of your faction
 Player | Command | `/f claim <faction>` | `eaglefactions.player.claim` | Claims a land where a player is currently standing.
 Player | Command | `/f squareclaim <radius>` | `eaglefactions.player.radiusclaim` | Claims territories in radius.
+Player | Command | `/f fillclaim` | `eaglefactions.player.fillclaim` | Claims chunks in flood style starting from player position
 Player | Command | `/f autoclaim` | `eaglefactions.player.autoclaim` | Turns on/off autoclaiming
 Player | Command | `/f unclaim` | `eaglefactions.player.unclaim` | Unclaim a land where a player is currently standing
 Player | Command | `/f unclaimall` | `eaglefactions.player.unclaimall` | Unclaims all lands
@@ -51,6 +52,7 @@ Player | Command | `/f attack` | `eaglefactions.player.attack` | Attacks a claim
 Player | Command | `/f map` | `eaglefactions.player.map` | Shows faction's map. You can even claim lands by clicking unclaimed lands on the map
 Player | Command | `/f automap` | `eaglefactions.player.automap` | Shows map everytime you change a chunk
 Player | Command | `/f home [<faction>]` | `eaglefactions.player.home` | Teleports to faction's home
+**Admin** | Command | `/f home <faction>` | `eaglefactions.admin.home.teleport_to_others` | Teleports to other factions home
 Player | Extra | Not a command | `eaglefactions.admin.home.nodelay` | Ignores the home teleport delay time
 Player | Command | `/f sethome` | `eaglefactions.player.sethome` | Sets faction's home
 Player | Command | `/f coords <faction>` | `eaglefactions.player.coords` | Shows coordinates of all faction's members, faction's home and nearest faction territory.
@@ -65,9 +67,11 @@ Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` 
 **Admin** | Command | `/f restorebackup <name>` | `eaglefactions.admin.backup.restore` | Restores the given Eagle Factions backup
 **Admin** | Command | `/f reload` | `eaglefactions.admin.reload` | Reloads config files (so that you don't need to restart your server)
 **Admin** | Command | `/f adminmode` | `eaglefactions.admin.adminmode` | Turns on/off faction's adminmode.
-**Admin** | Permission | Not a command | `eaglefactions.adminmode` | Gives constant admin mode (acess to protected claims)
+**Admin** | Permission | Not a command | `eaglefactions.constant.adminmode` | Gives constant admin mode (acess to protected claims)
 **Admin** | Command | `/f setpower <player> <amount>` | `eaglefactions.admin.setpower` | Sets player's power
-**Admin** | Command | `/f maxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
+**Admin** | Command | `/f setmaxpower <player> <amount>` | `eaglefactions.admin.maxpower` | Sets player's maxpower
+**Admin** | Command | `/f setmaxpower_forall <amount>` | `eaglefactions.admin.maxpowerforall` | Sets maxpower for all players
+**Admin** | Command | `/f setfaction <player> <faction> <rank>` | `eaglefactions.admin.setfaction` | Force sets player faction
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
 **Admin** | Command | `/f regen <faction>` | `eaglefactions.admin.regen` | Disbands the given faction and then regenerate its claimed chunks
 **Admin** | Command | `/f debug` | `eaglefactions.admin.debug` | Toggles Debug Mode
