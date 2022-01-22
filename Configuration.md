@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.15.3**
+Config file **actual for 0.16.0**
 
 ```
 ###########################################################################
@@ -20,17 +20,17 @@ Config file **actual for 0.15.3**
 ##                                                                       ##
 ##                                                                       ##
 ##                  Simple yet powerful factions plugin                  ##
-##                           Version: 0.15.3                             ##
+##                           Version: 0.16.0                             ##
 ##                                                                       ##
 ###########################################################################
 
 # Here you can choose a language file that should be used for plugin text messages. Default: english.conf
-# Check here what languages are currently available -> https://github.com/Aquerr/EagleFactions/tree/master/common/src/main/resources/assets/eaglefactions/messages
+# Check here what languages are currently available -> https://github.com/Aquerr/EagleFactions/tree/master/common/src/main/resources/assets/eaglefactions/lang
 language-file="english.conf"
 
 storage {
     # Which storage type should be used?
-    # Available storage types: "hocon", "h2", "mysql", "mariadb"
+    # Available storage types: "hocon", "h2", "sqlite", "mysql", "mariadb"
     type="hocon"
 
     # If you are using a SQL database then you can setup a username and password for your connection here.
@@ -77,6 +77,8 @@ attack-time=10
 inform-about-attack=true
 # Shows coordinates of the attacked claim to the attacked faction. Default: true
 show-attacked-claim=true
+# Show attack in bossbar? (If 'false' then seconds will be shown in action bar) Default: true
+show-attack-in-bossbar=true
 
 #Informs the attacked faction about destroyed claim (after successful attack). Default: true
 inform-about-destroy=true
@@ -112,8 +114,8 @@ pvp-logger {
     ]
 }
 
-# Factions which have been inactive for some amount of time will be removed
-# Sufix determines the type of time: d = days, h = hours, m = minutes, s = seconds (Default: 0)
+# Factions which have been inactive for some amount of time will be removed.
+# Suffix determines the type of time: d = days, h = hours, m = minutes, s = seconds (Default: 0)
 # "10d" = factions will be deleted after 10 days
 # "0" = factions will not be deleted
 factions-remover {
@@ -125,6 +127,11 @@ factions-remover {
     # Should EF regenerate chunks claimed by faction on faction removal?
     regenerate-when-removed=false
 }
+
+# Here you can specify what commands will be blocked when player enters other factions territory
+# You can specify commands by writing them with slash "/" or without it. For example -> "/f home" or "f home" will give the same result
+# Regex patterns are supported.
+blocked-commands-in-other-faction-territory=[]
 
 #######################################################
 #                                                     #
@@ -218,8 +225,8 @@ delayed-claim {
     claiming-time=10
 }
 
-# Here you can specify which items/blocks will NOT be affected by protection system
-# Regex is fully supported.
+# Here you can specify which items and blocks will NOT be affected by the protection system.
+# Regex patterns are supported.
 # E.g. enderio:.* will whitelist all items and blocks from Ender IO.
 # E.g. thermal.*:.* will whitelist all items and blocks from any mod that starts with word "thermal"
 allowed-items-and-blocks {
@@ -267,6 +274,20 @@ allowed-items-and-blocks {
             "enderio:windmill"
         ]
     }
+
+    wilderness {
+        items-whitelist=[
+            ""
+        ]
+
+        place-destroy-whitelist=[
+            ""
+        ]
+
+        interact-whitelist=[
+            ""
+        ]
+    }
 }
 
 #######################################################
@@ -279,11 +300,11 @@ allowed-items-and-blocks {
 # Available Options: "tag", "name", "none"
 faction-prefix=tag
 
-# This config node let's you specify which faction ranks will be showed in the chat.
+# This config node let's you specify which faction ranks are visible in the chat.
 # Simply remove a rank from the list and it will not be shown in the chat before player's nickname.
 # Available ranks: LEADER, OFFICER, MEMBER, RECRUIT
 # Default: All ranks are always visible.
-# Note: Make sure ranks letters are in uppercase.
+# Note: Make sure all letters are in uppercase.
 visible-ranks {
     global-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
     alliance-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
@@ -299,11 +320,15 @@ colored-tags-allowed=true
 
 # Here you can edit characters that shows on the chat before and after factions prefix. For example: [TAG]
 # You can even color these character by using ampersand color codes. For example: "&4[" will give you a red square bracket [
-faction-prefix-start="["
-faction-prefix-end="]"
+faction-prefix-start="&r["
+faction-prefix-end="&r]"
+
+# Default tag color (used for newly created factions and also when colored-tags-allowed=false)
+# See the full list of available colors here https://jd.spongepowered.org/spongeapi/7.3.0/org/spongepowered/api/text/format/TextColors.html
+default-tag-color="GREEN"
 
 # The chat prefix of non-faction player. Default: None.
-# You need to explicitly write here [ and ] if you want them in the prefix.
+# You need to explicitly write here square brackets "[" and "]" if you want them in the prefix.
 # Minecraft color codes are supported.
 non-faction-player-prefix=""
 
@@ -384,10 +409,12 @@ block-home-after-death-in-own-faction {
 
 dynmap {
     # Enables Dynmap Integration
-    enabled=false
+    enabled=true
 
-    ### Customization (you can pick the colors on HEX color pciker)
-    # Color of faction that isn't Safe or War zone
+    ### Customization (you can pick the colors on HEX color picker)
+    # Color of the normal faction
+    # NOTE: When colored-tags-allowed=true then faction's tag color is used as faction's area color.
+    # When colored-tags-allowed=false then the color from this node is used.
     faction-color=0x00FF00
 
     # Color of SafeZone faction
