@@ -29,3 +29,4 @@ Name | Description |
 ----|:-------------|
 **%factionplayer_power%** | Gets player's power
 **%factionplayer_maxpower%** | Gets player's maxpower
+**%factionplayer_last_online%** | Gets player's last online
