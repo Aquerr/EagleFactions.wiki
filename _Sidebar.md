@@ -25,3 +25,4 @@
 
 🔗 [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
  * 🗺️ [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
+ * 🗺️ [Bluemap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Bluemap)
