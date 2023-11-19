@@ -20,13 +20,17 @@ Config file **actual for 0.16.0**
 ##                                                                       ##
 ##                                                                       ##
 ##                  Simple yet powerful factions plugin                  ##
-##                           Version: 0.16.0                             ##
+##                           Version: 0.17.2                             ##
 ##                                                                       ##
 ###########################################################################
 
 # Here you can choose a language file that should be used for plugin text messages. Default: english.conf
 # Check here what languages are currently available -> https://github.com/Aquerr/EagleFactions/tree/master/common/src/main/resources/assets/eaglefactions/lang
-language-file="english.conf"
+language="en"
+
+# By default, Eagle Factions checks for new available version online and informs about it in the server console at startup.
+# Also, it informs players with "eaglefactions.admin.version.notify" permission about new version available when they join the game.
+version-check=true
 
 storage {
     # Which storage type should be used?
@@ -39,7 +43,7 @@ storage {
 
     # Database url. If you are using MySQL then this field will be used to determine the url of the database. E.g. localhost:3306/ + database-file-name
     # All other databases are stored in eaglefaction's config folder. NOTE: This must end with "/" as name is then added to this url.
-    database-url="localhost:3306/"
+    database-url="//localhost:3306/"
 
     # Database file name. Default: "eaglefactions"
     database-file-name="eaglefactions"
@@ -368,37 +372,41 @@ power {
 #######################################################
 
 # Can faction home be placed outside the faction claim? Default: false
-can-place-home-outside-faction-claim=false
+home {
+    # Time (seconds) you need to wait to use home command again.
+    cooldown=60
 
-# Should mobs be spawned in safezone? Default: true NOTE: Hostile mobs are never spawned in safezone.
-spawn-mobs-in-safezone=true
+    # Time (seconds) you need to stay still after using /f home
+    delay=5
 
-# Should mobs be spawned in warzone? Default: true
-spawn-mobs-in-warzone=true
-# Should hostile mobs be spawned in warzone? Default: true
-spawn-hostile-mobs-in-warzone=true
+    # Should it be possible to teleport to faction's home from other worlds?
+    teleport-between-worlds=false
 
-# Should mobs be spawned in faction's territory? Default: true
-spawn-mobs-in-factions-territory=true
-# Should hostile mobs be spawned in faction's territory? Default: true
-spawn-hostile-mobs-in-factions-territory=true
+    # Can faction home be placed outside the faction claim? Default: false
+    can-place-outside-faction-claim=false
 
-# Should player be spawned at faction's home after death? Default: false
-spawn-at-home-after-death=false
+    # Should player be spawned at faction's home after death? Default: false
+    spawn-at-home-after-death=false
 
-# Time (seconds) you need to stay still after using /f home
-home-delay=5
+    # Extra feature which after toggling on blocks teleporting to faction's home if a player just died in own faction's territory.
+    block-home-after-death-in-own-faction {
+        toggled=false
+        block-time=60
+    }
 
-# Time (seconds) you need to wait to use home command again.
-home-cooldown=60
+    # Animation options, enabled by default. Disabling may increase performnace.
+    teleport-animation {
 
-# Should it be possible to teleport to faction's home from other worlds?
-home-from-other-worlds=false
+        # Teleport animation (particles) at source (player) location
+        source {
+            enabled=true
+        }
 
-# Extra feature which after toggling on blocks teleporting to faction's home if a player just died in own faction's territory.
-block-home-after-death-in-own-faction {
-    toggled=false
-    time=60
+        # Teleport animation (particles) at destination (home) location
+        destination {
+            enabled=true
+        }
+    }
 }
 
 #######################################################
@@ -425,6 +433,40 @@ dynmap {
 
     # Icon of the faction home marker. Full icon list is located at
     # https://github.com/webbukkit/DynmapCore/blob/master/src/main/java/org/dynmap/markers/impl/MarkerAPIImpl.java#L65-L74
+    faction-home-marker="greenflag"
+
+    ### Factions privacy (Information showed in faction description showed in an infowindow)
+
+    # Shows the faction's leader
+    show-faction-leader=true
+
+    # Shows info about faction members
+    members-info=true
+}
+
+#######################################################
+#                                                     #
+#                  Bluemap Integration                #
+#                                                     #
+#######################################################
+
+bluemap {
+    # Enables BlueMap Integration
+    enabled=true
+
+    ### Customization (you can pick the colors on HEX color picker)
+    # Color of the normal faction
+    # NOTE: When colored-tags-allowed=true then faction's tag color is used as faction's area color.
+    # When colored-tags-allowed=false then the color from this node is used.
+    faction-color=0x00FF00
+
+    # Color of SafeZone faction
+    safezone-color=0x800080
+
+    # Color of WarZone faction
+    warzone-color=0xFF0000
+
+    # Icon of the faction home marker. Full icon list is located at
     faction-home-marker="greenflag"
 
     ### Factions privacy (Information showed in faction description showed in an infowindow)
