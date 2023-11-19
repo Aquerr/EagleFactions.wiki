@@ -29,6 +29,9 @@ Player | Command | `/f version` | `eaglefactions.player.version` | Gives access 
 Player | Command | `/f info <faction>` | `eaglefactions.player.info` | Gives access to info commands
 Player | Command | `/f info <faction>` | `eaglefactions.player.info.self` | Gives access to self info command
 Player | Commnad | `/f info <faction>` | `eaglefactions.player.info.others` | Gives access to others info command
+Player | Command | `/f relations <faction>` | `eaglefactions.player.relations` | Gives access to relations commands
+Player | Command | `/f relations <faction>` | `eaglefactions.player.relations.self` | Gives access to self relations commands
+Player | Command | `/f relations <faction>` | `eaglefactions.player.relations.others` | Gives access to others relations commands
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <faction>` | `eaglefactions.player.ally` | Gives access to ally command
 Player | Command | `/f truce <faction>` | `eaglefactions.player.truce` | Gives access to truce command
