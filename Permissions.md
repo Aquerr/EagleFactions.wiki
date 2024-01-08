@@ -9,7 +9,7 @@ Also, take a look at `/f perms` command. By using it, You can setup what your te
 **For the latest permissions** you can also check the [Java file](https://github.com/Aquerr/EagleFactions/blob/api-8/src/main/java/io/github/aquerr/eaglefactions/PluginPermissions.java).
 
 ## List of Permissions 🔏
-Actual for version **0.16.0**:
+Actual for version **0.17.3**:
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
@@ -77,6 +77,8 @@ Player | Command | `/f motd <message of the day>` | `eaglefactions.player.motd` 
 **Admin** | Command | `/f setfaction <player> <faction> <rank>` | `eaglefactions.admin.setfaction` | Force sets player faction
 **Admin** | Command | `/f feather` | `eaglefactions.admin.feather` | Gives Eagle's feather
 **Admin** | Command | `/f regen <faction>` | `eaglefactions.admin.regen` | Disbands the given faction and then regenerate its claimed chunks
+**Admin** | Command | `/f flags <faction>` | `eaglefactions.admin.flags` | Shows faction flags (mob_grief, pvp, powerloss etc.)
+**Admin** | Command | `/f setflag <faction> <flag> <value>` | `eaglefactions.admin.setflag` | Sets flag value (mob_grief, pvp, powerloss etc.)
 **Admin** | Command | `/f debug` | `eaglefactions.admin.debug` | Toggles Debug Mode
 **Admin** | Notify | Not a command | `eaglefactions.admin.version.notify`| Notifies a player about the new version if there is one
 **Admin** | Build | Not a command | `eaglefactions.safezone.build` | Allows building in the SafeZone
