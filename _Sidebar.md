@@ -12,6 +12,7 @@
 
 ⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
  * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
+ * [Protection Flags](https://github.com/Aquerr/EagleFactions/wiki/Protection-Flags)
 
 🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
 
