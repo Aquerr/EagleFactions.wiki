@@ -4,7 +4,7 @@ Main config file will be generated after server start. Ths file contains all con
 
 **NOTE: If future updates will add more config nodes to this file, you will need to delete this file and regenerate it!**
 
-Config file **actual for 0.16.0**
+Config file **actual for 0.17.3**
 
 ```
 ###########################################################################
@@ -20,7 +20,7 @@ Config file **actual for 0.16.0**
 ##                                                                       ##
 ##                                                                       ##
 ##                  Simple yet powerful factions plugin                  ##
-##                           Version: 0.17.2                             ##
+##                           Version: 0.17.3                             ##
 ##                                                                       ##
 ###########################################################################
 
@@ -144,29 +144,29 @@ blocked-commands-in-other-faction-territory=[]
 #######################################################
 
 name {
-    # This determines the maximum amount of characters a Factions's name can be. Default: 30
+    # This determines the maximum amount of characters a Faction's name can be. Default: 30
     max-length=30
-    # This determines the minimum amount of characters a Factions's name can be. Default: 3
+    # This determines the minimum amount of characters a Faction's name can be. Default: 3
     min-length=3
 }
 
 tag {
-    # This determines the maximum amount of characters a Factions's tag can be. Default: 5
+    # This determines the maximum amount of characters a Faction's tag can be. Default: 5
     max-length=5
-    # This determines the minimum amount of characters a Factions's tag can be. Default: 2
+    # This determines the minimum amount of characters a Faction's tag can be. Default: 2
     min-length=2
 }
 
 # Here you can toggle creating factions by items. Simply change "toggled" value to true.
 # You can set up which items should be taken from the player in the list below.
-creating-by-items{
+creating-by-items {
     toggled=false
 
-    # Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
-    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
+    # Current list contains: 35 orange wool, 20 wooden oak planks, 4 iron ingots.
+    # Add every item/block in format minecraft:orange_wool|42 where minecraft:orange_wool is an item/block id and 42 is the quantity.
     items=[
-        "minecraft:wool:1|35",
-        "minecraft:planks|20",
+        "minecraft:orange_wool|35",
+        "minecraft:oak_planks|20",
         "minecraft:iron_ingot|4"
     ]
 }
@@ -214,11 +214,11 @@ connected-claims=false
 claiming-by-items {
     toggled=false
 
-    # Current list contains: 35 orange wool, 20 wooden planks, 4 iron ingots.
-    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is an amount.
+    # Current list contains: 35 orange wool, 20 wooden oak planks, 4 iron ingots.
+    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is the quantity.
     items=[
-        "minecraft:wool:1|35",
-        "minecraft:planks|20",
+        "minecraft:orange_wool|35",
+        "minecraft:oak_planks|20",
         "minecraft:iron_ingot|4"
     ]
 }
@@ -237,7 +237,7 @@ allowed-items-and-blocks {
     safe-zone {
         # Here you can specify which items players will be able to use in protected territory.
         items-whitelist=[
-            "minecraft:sword"
+            "minecraft:iron_sword"
         ]
 
         # Here you can specify which blocks players will be able to place and destroy
@@ -253,7 +253,7 @@ allowed-items-and-blocks {
 
     war-zone {
         items-whitelist=[
-            "minecraft:sword"
+            "minecraft:iron_sword"
         ]
 
         place-destroy-whitelist=[
@@ -267,7 +267,7 @@ allowed-items-and-blocks {
 
     normal-faction {
         items-whitelist=[
-            "minecraft:sword"
+            "minecraft:iron_sword"
         ]
 
         place-destroy-whitelist=[
@@ -343,6 +343,11 @@ suppress-other-factions-messages-while-in-team-chat=false
 # If turned off, messages like "You don't have access to do this" will not be shown in the chat.
 # Default: true
 display-protection-system-messages=true
+
+# Display faction tags in tablist (the table you see when you by default press TAB).
+# If you are using other plugins for modyfing tablists, consider setting this value to false.
+# Default: true
+display-faction-tags-in-tablist=true
 
 #######################################################
 #                                                     #
