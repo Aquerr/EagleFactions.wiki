@@ -5,7 +5,12 @@ You can specify what storage type should be used in the **Settings.conf** config
 ```
 storage {
     # Which storage type should be used?
-    # Available storage types: "hocon", "h2", "mysql", "mariadb"
+    # Available storage types (default: hocon):
+    # - "hocon" (Recommended)
+    # - "h2"    (Recommended)
+    # - "sqlite"
+    # - "mysql"
+    # - "mariadb"
     type="hocon"
 
     # If you are using a SQL database then you can setup a username and password for your connection here.
@@ -14,7 +19,7 @@ storage {
 
     # Database url. If you are using MySQL then this field will be used to determine the url of the database. E.g. localhost:3306/ + database-file-name
     # All other databases are stored in eaglefaction's config folder. NOTE: This must end with "/" as name is then added to this url.
-    database-url="localhost:3306/"
+    database-url="//localhost:3306/"
 
     # Database file name. Default: "eaglefactions"
     database-file-name="eaglefactions"
