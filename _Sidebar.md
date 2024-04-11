@@ -1,3 +1,5 @@
+### 1.0.0
+
 💾 [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 
 📄 [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
