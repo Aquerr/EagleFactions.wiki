@@ -14,7 +14,7 @@
 
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
-⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
+⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories)
  * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
  * [Protection Flags](https://github.com/Aquerr/EagleFactions/wiki/Protection-Flags)
 
