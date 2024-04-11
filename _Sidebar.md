@@ -34,4 +34,5 @@
 #### Docs for x.x.x < 1.0.0
 
 🔏 [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions%E2%80%90old)
+
 🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
