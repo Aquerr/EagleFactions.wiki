@@ -32,7 +32,6 @@ At this moment you can use following storage types:
 
 **File-based storage which are often easy to edit in a text-editor program:**
  - HOCON (.conf) **(Recommended)**
- - JSON (.json) **(Not yet available)**
 
 **Database storage:**
  - H2 **(Recommended)**
