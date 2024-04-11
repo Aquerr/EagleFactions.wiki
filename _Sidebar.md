@@ -16,8 +16,6 @@
  * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
  * [Protection Flags](https://github.com/Aquerr/EagleFactions/wiki/Protection-Flags)
 
-🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
-
 💀 [Destroying Other Factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 
 🔏 [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
@@ -29,3 +27,8 @@
 🔗 [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
  * 🗺️ [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
  * 🗺️ [Bluemap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Bluemap)
+
+***
+x.x.x < 1.0.0
+
+🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
