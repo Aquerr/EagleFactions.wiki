@@ -1,4 +1,4 @@
-### 1.0.0
+#### 1.0.0
 
 💾 [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
 
@@ -31,6 +31,6 @@
  * 🗺️ [Bluemap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Bluemap)
 
 ***
-x.x.x < 1.0.0
+#### x.x.x < 1.0.0
 
 🔒 [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
