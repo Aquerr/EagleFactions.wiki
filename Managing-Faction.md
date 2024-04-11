@@ -1,4 +1,4 @@
-## Managing Faction
+## Managing Faction 🛠️
 
 This page will guide you through how to create a simple faction and how to manage it.
 
@@ -11,6 +11,40 @@ To create a faction simply run ``/f create <tag> <name>`` command in the chat, w
 If you somehow make a mistake with naming your faction or decide to change its name or tag later you can use ``/f rename <newname>`` and ``/f tag <newtag>`` commands.
 
 Oh, and the **tag** can be colored as well! Just use ``/f tagcolor <color>`` to change the color of your tag.
+
+### Creation cost 💰
+
+**NOTE: This feature is available since 1.16.5**
+
+By default creating a faction is free. 
+
+However, there actually is a way for making creation cost something. It can be configured in the configuration file.
+
+There are few built-in cost types that you can use:
+- power
+- having-power
+- items
+
+Add-on plugins can add their own cost types.
+
+Now, let's say you would want to make creation cost 4 iron ingots and require player to have at least 8 power. You could do the following in the config file:
+```
+creation-cost {
+     costs=[
+            {
+                type=having-power,
+                value=8
+            },
+            {
+                type=items,
+                value=[
+                    "minecraft:iron_ingot|4"
+                ]
+            }
+     ]
+```
+
+Take a look at comments inside config file to get to know more. 😄
 
 ## Description & Message of the day
 
