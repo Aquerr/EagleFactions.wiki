@@ -8,7 +8,7 @@ Plugin is constantly updating so the list **may be changed in the future**.
 
 ## List of Permissions 🔏
 
-Actual for **1.0.0**:
+Actual for **1.0.0** (for older versions [look here](https://github.com/Aquerr/EagleFactions/wiki/Permissions%E2%80%90old)):
 
 Level | Type | Usage | Permission | Description 
 ----|:-------------|----|-------|-------------
