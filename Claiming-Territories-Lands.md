@@ -55,7 +55,7 @@ So, if you want to have more claims, simply invite more people to your faction.
 
 ### Claiming cost 💰
 
-**Since 1.16.5**
+**NOTE: This feature is available since 1.16.5**
 
 By default claiming territories is free. 
 
