@@ -1,6 +1,6 @@
 # 🔐 Permissions 🔐
 
-**Note: This is permissions and commands list for Eagle Factions versions prior to 1.0.0**
+**Note: This page contains permissions and commands list for Eagle Factions versions prior to 1.0.0**
 
 Also, take a look at `/f perms` command. By using it, You can setup what your team members and allies are able to do in your faction's territory.
 
