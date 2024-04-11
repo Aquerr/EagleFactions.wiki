@@ -22,7 +22,7 @@ Take a look at our wiki below and find what you are looking for!
   * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
 * [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
-* ~~Custom in-faction ranks~~
+* [Custom Ranks](https://github.com/Aquerr/EagleFactions/wiki/Custom-Ranks)
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
 * [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 * [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
