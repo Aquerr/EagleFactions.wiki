@@ -10,6 +10,8 @@ Take a look at our wiki below and find what you are looking for!
 
 ## Menu
 
+### 1.0.0
+
 * [Installation](https://github.com/Aquerr/EagleFactions/wiki/Installation)
   * [Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration)
     * [Worlds Configuration](https://github.com/Aquerr/EagleFactions/wiki/Configuration-Worlds)
@@ -20,10 +22,14 @@ Take a look at our wiki below and find what you are looking for!
     * [Claiming territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
     * [Internal Claiming](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming)
   * [Destroying other factions](https://github.com/Aquerr/EagleFactions/wiki/Destroying-other-factions)
-* [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
 * [Permissions & Commands](https://github.com/Aquerr/EagleFactions/wiki/Permissions)
 * [Custom Ranks](https://github.com/Aquerr/EagleFactions/wiki/Custom-Ranks) (since 1.16.5)
 * [PVP-Logger](https://github.com/Aquerr/EagleFactions/wiki/PVP-Logger)
 * [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 * [Integrations](https://github.com/Aquerr/EagleFactions/wiki/Integrations)
   * [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
+
+***
+Before 1.0.0
+
+* [Faction Internal Permissions](https://github.com/Aquerr/EagleFactions/wiki/Faction-Internal-Permissions)
