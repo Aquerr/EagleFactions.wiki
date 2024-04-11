@@ -40,6 +40,10 @@ Insted of invition others you can also make your faction public by using ``/f pu
 
 There is a specially dedicated wiki page for this topic. [See it here.](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
 
+## Custom ranks
+
+There is a specially dedicated wiki page for this topic. [See it here.](https://github.com/Aquerr/EagleFactions/wiki/Custom-Ranks)
+
 ## Faction's home
 
 All factions can have so called **faction's home**. It is a location where faction's members can teleport to.
