@@ -2,6 +2,8 @@
 
 Let's talk about how claiming system works.
 
+***
+
 ### General 📄
 
 Claiming territories is very important thing for you who want to have some sort of protection in your faction.
@@ -15,6 +17,8 @@ Claiming gives you:
 Territory claiming in Eagle Factions is **chunk-based**. That means, when preforming a claim operation, the entire **chunk (16x16x256 segment of Minecraft world)** is claimed and added to the faction.
 
 It is **NOT** possible to claim only few blocks within a chunk.
+
+***
 
 ### Claiming 🎏
 
@@ -32,6 +36,8 @@ You can even claim territories in **/f map** command by clicking the territories
 
 Eagle Factions provides a simple internal faction system as well. You can read more about it on [this page](https://github.com/Aquerr/EagleFactions/wiki/Internal-Claiming).
 
+***
+
 ### Claim Limit 🛑
 
 There must be something that can limit the amount of claims a faction can have.
@@ -44,6 +50,8 @@ If there are 4 players in a faction and each of them has power equal to 5 then t
 _**It is really not that hard to understand isn't it?!**_ 😄
 
 So, if you want to have more claims, simply invite more people to your faction.
+
+***
 
 ### Claiming cost 💰
 
@@ -77,6 +85,8 @@ claiming-cost {
 
 Take a look at comments inside config file to get to know more. 😄
 
+***
+
 ### ☮️ SafeZone & WarZone ⚔️
 
 There are two predefined factions which already exists when your server is starting.
@@ -94,6 +104,8 @@ Then, you can either stand in the chunk you want as SafeZone and type **/f claim
 **But how much land can I claim for SafeZone and WarZone?**
 
 You can claim 9999 chunks for SafeZone and WarZone. 😄 
+
+***
 
 ### Eagle's Feather 🦅
 
