@@ -8,7 +8,7 @@ Below you can find a list of all integrations that Eagle Factions provides.
 
 * [Dynmap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Dynmap)
 * [Bluemap](https://github.com/Aquerr/EagleFactions/wiki/Integrations-Bluemap)
-* [PlaceholderAPI](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
+* [Placeholders](https://github.com/Aquerr/EagleFactions/wiki/Placeholders)
 * [MagiBridge](https://github.com/Aquerr/EagleFactions/wiki/MagiBridge) (In MagiBridge's code)
 
 **Planned**:
