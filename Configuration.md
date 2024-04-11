@@ -20,7 +20,7 @@ Config file **actual for 0.17.3**
 ##                                                                       ##
 ##                                                                       ##
 ##                  Simple yet powerful factions plugin                  ##
-##                           Version: 0.17.3                             ##
+##                           Version: 1.0.0                              ##
 ##                                                                       ##
 ###########################################################################
 
@@ -34,7 +34,12 @@ version-check=true
 
 storage {
     # Which storage type should be used?
-    # Available storage types: "hocon", "h2", "sqlite", "mysql", "mariadb"
+    # Available storage types (default: hocon):
+    # - "hocon" (Recommended)
+    # - "h2"    (Recommended)
+    # - "sqlite"
+    # - "mysql"
+    # - "mariadb"
     type="hocon"
 
     # If you are using a SQL database then you can setup a username and password for your connection here.
@@ -143,39 +148,159 @@ blocked-commands-in-other-faction-territory=[]
 #                                                     #
 #######################################################
 
-name {
-    # This determines the maximum amount of characters a Faction's name can be. Default: 30
-    max-length=30
-    # This determines the minimum amount of characters a Faction's name can be. Default: 3
-    min-length=3
-}
+faction {
 
-tag {
-    # This determines the maximum amount of characters a Faction's tag can be. Default: 5
-    max-length=5
-    # This determines the minimum amount of characters a Faction's tag can be. Default: 2
-    min-length=2
-}
+    name {
+        # This determines the maximum amount of characters a Faction's name can be. Default: 30
+        max-length=30
+        # This determines the minimum amount of characters a Faction's name can be. Default: 3
+        min-length=3
+    }
 
-# Here you can toggle creating factions by items. Simply change "toggled" value to true.
-# You can set up which items should be taken from the player in the list below.
-creating-by-items {
-    toggled=false
+    tag {
+        # This determines the maximum amount of characters a Faction's tag can be. Default: 5
+        max-length=5
+        # This determines the minimum amount of characters a Faction's tag can be. Default: 2
+        min-length=2
+    }
 
-    # Current list contains: 35 orange wool, 20 wooden oak planks, 4 iron ingots.
-    # Add every item/block in format minecraft:orange_wool|42 where minecraft:orange_wool is an item/block id and 42 is the quantity.
-    items=[
-        "minecraft:orange_wool|35",
-        "minecraft:oak_planks|20",
-        "minecraft:iron_ingot|4"
-    ]
-}
+    # Describes faction creation cost.
+    creation-cost {
 
-player-limit {
-    # Turns on/off player limit in factions. Default: false
-    toggled=false
-    # Player limit in the faction. Default: 15
-    limit=15
+        # The costs list. It can contain multiple costs.
+        # Built-in cost types are: power, having-power, items.
+        # See the comments below on how to add them.
+        # Default: no cost (empty list)
+        costs=[
+
+            # Current list contains: 35 orange wool, 20 wooden oak planks, 4 iron ingots.
+            # Add every item/block in format minecraft:orange_wool|42 where minecraft:orange_wool is an item/block id and 42 is the quantity.
+            ##        {
+            ##            type=items,
+            ##            value=[
+            ##                "minecraft:orange_wool|35",
+            ##                "minecraft:oak_planks|20",
+            ##                "minecraft:iron_ingot|4"
+            ##            ]
+            ##        },
+
+            # Having power cost. Basically means that the player creating the faction must have the specified amount of power to create the faction.
+            # The power will NOT be taken from player.
+            ##        {
+            ##            type=having-power,
+            ##            value=20
+            ##        },
+
+            # Power cost. Takes power from player as a payment for creating the faction.
+            ##        {
+            ##            type=power,
+            ##            value=2
+            ##        }
+
+            # Other plugins/addons may add their own payment methods, for example money payment.
+        ]
+    }
+
+    player-limit {
+        # Turns on/off player limit in factions. Default: false
+        enabled=false
+        # Player limit in the faction. Default: 15
+        limit=15
+    }
+
+    # Default ranks iniside factions.
+    # You can edit it to make new factions start with different ranks and permissions.
+    # Note: There are two special ranks that must ALWAYS exist. It is the "default" rank and "leader".
+    # "default" = given for new players in faction or when they do not have any rank.
+    # "leader" = given for faction leader/owner.
+    default-ranks {
+        ranks=[
+            {
+                # The unique name of the rank. Used in commands and storage.
+                # "leader" rank must always exists. If you want, change its display_name instead.
+                name=leader
+
+                # The display name. Displayed in the chat. Setting it to "" will make it not display.
+                display_name="&6Leader"
+
+                # Rank's in-faction permissions. For example, allow block placement/destroy, sending invites, rank management etc,
+                permissions=[
+                    INTERACT,
+                    BLOCK_PLACE,
+                    BLOCK_DESTROY,
+                    TERRITORY_CLAIM,
+                    ATTACK,
+                    INVITE_PLAYERS,
+                    VIEW_FACTION_CHEST,
+                    MANAGE_RANKS,
+                    ASSIGN_RANKS,
+                    MANAGE_INTERNAL_CLAIMS,
+                    KICK_MEMBERS,
+                    MANAGE_FACTION_HOME,
+                    MANAGE_MOTD,
+                    MANAGE_DESCRIPTION,
+                    MANAGE_IS_PUBLIC,
+                    MANAGE_TAG_NAME,
+                    MANAGE_TAG_COLOR,
+                    MANAGE_RELATIONS,
+                    RENAME_FACTION,
+                    INTERNAL_CLAIM_BYPASS_ACCESS
+                ]
+
+                # Rank's position in ladder. Higher number means higher position in faction/guild.
+                # NOTE: There should NEVER be two ranks with same ladderPosition.
+                ladder_position=1000
+
+                # Determines if the rank should be displayed in the chat before player's nickname.
+                display_in_chat=true
+            },
+            {
+                name=officer
+                display_name="&6Officer"
+                permissions=[
+                    INTERACT,
+                    BLOCK_PLACE,
+                    BLOCK_DESTROY,
+                    TERRITORY_CLAIM,
+                    ATTACK,
+                    INVITE_PLAYERS,
+                    KICK_MEMBERS,
+                    VIEW_FACTION_CHEST,
+                    ASSIGN_RANKS,
+                    MANAGE_FACTION_HOME,
+                    MANAGE_MOTD,
+                    MANAGE_DESCRIPTION,
+                    MANAGE_RELATIONS,
+                    MANAGE_INTERNAL_CLAIMS
+                ]
+                ladder_position=75
+                display_in_chat=true
+            },
+            {
+                name=member
+                display_name="&6Member"
+                permissions=[
+                    INTERACT,
+                    BLOCK_PLACE,
+                    BLOCK_DESTROY,
+                    VIEW_FACTION_CHEST
+                ]
+                ladder_position=50
+                display_in_chat=true
+            },
+            {
+                name=default # "default" rank must always exists. If you want, change its display_name instead.
+                display_name="&6Recruit"
+                permissions=[
+                    INTERACT,
+                    BLOCK_PLACE,
+                    BLOCK_DESTROY
+                ]
+                ladder_position=-1000
+                display_in_chat=true
+            }
+        ]
+    }
 }
 
 #######################################################
@@ -203,23 +328,47 @@ show-faction-enter-phrase=true
 # Require connected claims while claiming? Default: false
 connected-claims=false
 
-# Here you can toggle claiming territories by items. Simply change "toggled" value to true.
+# Here you can toggle claiming territories by items. Simply change "enabled" value to true.
 # You can set up which items should be taken from the player in the list below.
-claiming-by-items {
-    toggled=false
+claiming-cost {
+
+    # The costs list. It can contain multiple costs.
+    # Built-in cost types are: power, having-power, items.
+    # See the comments below on how to add them.
+    # Default: no cost (empty list)
+    costs=[
 
     # Current list contains: 35 orange wool, 20 wooden oak planks, 4 iron ingots.
-    # Add every item/block in format 35:1|42 where 35:1 is an item/block id and 42 is the quantity.
-    items=[
-        "minecraft:orange_wool|35",
-        "minecraft:oak_planks|20",
-        "minecraft:iron_ingot|4"
+    # Add every item/block in format minecraft:orange_wool|42 where minecraft:orange_wool is an item/block id and 42 is the quantity.
+    ##        {
+    ##            type=items,
+    ##            value=[
+    ##                "minecraft:orange_wool|35",
+    ##                "minecraft:oak_planks|20",
+    ##                "minecraft:iron_ingot|4"
+    ##            ]
+    ##        },
+
+    # Having power cost. Basically means that the player creating the faction must have the specified amount of power to create the faction.
+    # The power will NOT be taken from player.
+    ##        {
+    ##            type=having-power,
+    ##            value=20
+    ##        },
+
+    # Power cost. Takes power from player as a payment for creating the faction.
+    ##        {
+    ##            type=power,
+    ##            value=2
+    ##        }
+
+    # Other plugins/addons may add their own payment methods, for example money payment.
     ]
 }
 
 # Here you can edit the time (in seconds) before a territory will be claimed.
 delayed-claim {
-    toggled=false
+    enabled=false
     claiming-time=10
 }
 
@@ -298,17 +447,6 @@ allowed-items-and-blocks {
 # Available Options: "tag", "name", "none"
 faction-prefix=tag
 
-# This config node let's you specify which faction ranks are visible in the chat.
-# Simply remove a rank from the list and it will not be shown in the chat before player's nickname.
-# Available ranks: LEADER, OFFICER, MEMBER, RECRUIT
-# Default: All ranks are always visible.
-# Note: Make sure all letters are in uppercase.
-visible-ranks {
-    global-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
-    alliance-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
-    faction-chat=["LEADER", "OFFICER", "MEMBER", "RECRUIT"]
-}
-
 # Should faction's prefix show fist in the message or faction's rank? Default: true
 # Change it to false if you want faction's rank to be displayed first.
 faction-prefix-first-in-chat=true
@@ -322,7 +460,7 @@ faction-prefix-start="&r["
 faction-prefix-end="&r]"
 
 # Default tag color (used for newly created factions and also when colored-tags-allowed=false)
-# See the full list of available colors here https://jd.spongepowered.org/spongeapi/7.3.0/org/spongepowered/api/text/format/TextColors.html
+# See the full list of available colors here https://github.com/KyoriPowered/adventure/blob/main/4/api/src/main/java/net/kyori/adventure/text/format/NamedTextColor.java
 default-tag-color="GREEN"
 
 # The chat prefix of non-faction player. Default: None.
@@ -389,7 +527,7 @@ home {
 
     # Extra feature which after toggling on blocks teleporting to faction's home if a player just died in own faction's territory.
     block-home-after-death-in-own-faction {
-        toggled=false
+        enabled=false
         block-time=60
     }
 
