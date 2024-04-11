@@ -8,6 +8,8 @@
 
 🏰 [Creating & Managing Faction](https://github.com/Aquerr/EagleFactions/wiki/Managing-Faction)
 
+📜 [Custom Ranks](https://github.com/Aquerr/EagleFactions/wiki/Custom-Ranks)
+
 ⚔️ [Power-System](https://github.com/Aquerr/EagleFactions/wiki/Power-System)
 
 ⛰ [Claiming Territories](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)
