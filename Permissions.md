@@ -31,8 +31,8 @@ Player | Command | `/f info <faction>` | `eaglefactions.player.info.others` | Gi
 Player | Command | `/f relations [<faction>]` | `eaglefactions.player.relations` | Gives access to relations commands
 Player | Command | `/f relations [<faction>]` | `eaglefactions.player.relations.self` | Gives access to self relations commands
 Player | Command | `/f relations [<faction>]` | `eaglefactions.player.relations.others` | Gives access to others relations commands
-Player | Command | `/f relations <relation_type> list_permissions` | `eaglefactions.player.relations.permission.list` | Lists relation permissions
-Player | Command | `/f relations <relation_type> set_permission` | `eaglefactions.player.relations.permission.set` | Sets relation permission
+Player | Command | `/f relations list_permissions <relation_type>` | `eaglefactions.player.relations.permission.list` | Lists relation permissions
+Player | Command | `/f relations set_permission <relation_type> <permission>` | `eaglefactions.player.relations.permission.set` | Sets relation permission
 Player | Command | `/f player [player]` | `eaglefactions.player.player` | Shows informations about a player
 Player | Command | `/f ally <faction>` | `eaglefactions.player.ally` | Gives access to ally command
 Player | Command | `/f truce <faction>` | `eaglefactions.player.truce` | Gives access to truce command
