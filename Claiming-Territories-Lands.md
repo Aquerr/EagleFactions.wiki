@@ -45,6 +45,38 @@ _**It is really not that hard to understand isn't it?!**_ 😄
 
 So, if you want to have more claims, simply invite more people to your faction.
 
+### Claiming cost 💰
+
+**Since 1.16.5**
+
+By default claiming territories is free. 
+
+The only requirement that must be satisfied is the above claim limit (which by default is equal to faction's power).
+
+However, there actually is a way for making claiming cost something. It can be configured in the configuration file.
+
+There are few built-in cost types that you can use:
+- power
+- having-power
+- items
+
+Add-on plugins can add their own cost types.
+
+Now, let's say you would want to make claiming cost 4 iron ingots. You could do the following in the config file:
+```
+claiming-cost {
+     costs=[
+            {
+                type=items,
+                value=[
+                    "minecraft:iron_ingot|4"
+                ]
+            }
+     ]
+```
+
+Take a look at comments inside config file to get to know more. 😄
+
 ### ☮️ SafeZone & WarZone ⚔️
 
 There are two predefined factions which already exists when your server is starting.
