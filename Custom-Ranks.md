@@ -84,4 +84,4 @@ INTERNAL_CLAIM_BYPASS_ACCESS | Allows player to bypass internal claim protection
 
 ***
 
-**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)**
+**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories)**
