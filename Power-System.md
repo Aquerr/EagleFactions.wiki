@@ -42,4 +42,4 @@ At this time there are only two reasons why it is important to collect power:
 
 **Note: Remember that every value can be changed in the main config file**
 
-**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories-Lands)**
+**Next page: [Claiming Territories/Lands](https://github.com/Aquerr/EagleFactions/wiki/Claiming-Territories)**
