@@ -1,6 +1,6 @@
 ## ⚔️ Custom Ranks ⚔️ 
 
-👉 Since MC 1.16.5 **Eagle Factions** gives you the ability to create custom ranks in faction and assign them faction members.
+👉 Since MC 1.16.5 **Eagle Factions** gives you the ability to create custom ranks in faction and assign them to faction members.
 
 ***
 
