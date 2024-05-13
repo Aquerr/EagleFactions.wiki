@@ -26,7 +26,7 @@ Each usage of attack command will reset the wait time to 2 min.
 
 **Right now, nothing will happen if you lose all your claims**
 
-**But, it will be changed in the future**
+**If you have an idea and would want to suggest it, do it via Github issue** 😄 
 
 ***
 
